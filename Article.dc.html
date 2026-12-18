@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PICD · Article</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#303630;background:#FFFFFF;line-height:1.6}
+a{color:#24452F;text-decoration:none}a:hover{color:#496B4C}
+h1,h2,h3,h4{font-family:Manrope,system-ui,sans-serif;color:#24452F;margin:0;line-height:1.15;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+.w{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.ey{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#855630}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 22px;min-height:46px;border-radius:0;font-weight:600;font-size:15px;box-sizing:border-box;white-space:nowrap;border:0;cursor:pointer;font-family:inherit}
+.bo{background:#D5A64B;color:#24452F}.bo:hover{background:#E2BD6E;color:#24452F}
+.bv{background:#24452F;color:#fff}.bv:hover{background:#496B4C;color:#fff}
+.bi{border:1.5px solid rgba(255,255,255,.6);color:#fff;background:transparent}.bi:hover{background:rgba(255,255,255,.12);color:#fff}
+.bc{border:1.5px solid #24452F;color:#24452F;background:transparent}.bc:hover{background:#F2F4F1;color:#24452F}
+.lk{font-weight:600;display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.card{background:#fff;border:1px solid #DCD8CC;border-radius:0;box-sizing:border-box}
+.slot{background:#E6EAE4;color:#5C625C;font-size:13px;display:grid;place-items:center;text-align:center}
+/*anim*/
+@property --n{syntax:'<integer>';initial-value:0;inherits:false}
+.cnt{--n:var(--to);counter-reset:n var(--n);font-variant-numeric:tabular-nums}
+.cnt::after{content:counter(n)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@keyframes rv{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fd{from{opacity:0}to{opacity:1}}
+@keyframes zi{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+@keyframes cnt{from{--n:0}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08)}100%{transform:none;opacity:1}}
+@media (prefers-reduced-motion: no-preference){
+.b{transition:background-color .2s ease,color .2s ease,transform .15s ease,box-shadow .2s ease}
+.b:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 #D5A64B}.bo:hover{box-shadow:4px 4px 0 #24452F}
+.b:active{transform:none;box-shadow:none}
+.b svg,.lk svg{transition:transform .2s ease}
+.b:hover svg,.lk:hover svg,a:hover>.lk svg{transform:translateX(3px)}
+a.card,a[class~="card"]{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,border-color .2s ease}
+a.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(36,69,47,.12);border-color:#C9C4B5}
+a[style*="overflow: hidden"]>img,a.card>img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+a[style*="overflow: hidden"]:hover>img,a.card:hover>img{transform:scale(1.04)}
+[role="tab"],[aria-pressed]{transition:background-color .2s ease,color .2s ease,border-color .25s ease,box-shadow .2s ease}
+input,select,textarea{transition:border-color .2s ease,box-shadow .2s ease}
+h1{animation:rv .7s cubic-bezier(.2,.7,.2,1) both}
+h1+p{animation:rv .7s .12s cubic-bezier(.2,.7,.2,1) both}
+h1+p+div,h1+p+a{animation:rv .7s .24s cubic-bezier(.2,.7,.2,1) both}
+h1+p+div+div,h1+p+a+a{animation:rv .7s .36s cubic-bezier(.2,.7,.2,1) both}
+h1~nav,nav+h1~nav{animation:fd .5s both}
+.hero-img{animation:zi .9s .15s cubic-bezier(.2,.7,.2,1) both}
+.cnt{animation:cnt 1.6s .4s cubic-bezier(.2,.7,.2,1) both}
+.card{animation:rv .6s cubic-bezier(.2,.7,.2,1) both}
+:is(div,section)>.card:nth-child(2){animation-delay:.07s}
+:is(div,section)>.card:nth-child(3){animation-delay:.14s}
+:is(div,section)>.card:nth-child(4){animation-delay:.21s}
+:is(div,section)>.card:nth-child(5){animation-delay:.28s}
+:is(div,section)>.card:nth-child(n+6){animation-delay:.35s}
+[role="dialog"]{animation:fd .25s ease both}
+[role="dialog"] figure{animation:zi .35s cubic-bezier(.2,.7,.2,1) both}
+[role="tabpanel"]{animation:fd .35s ease both}
+[role="alert"]{animation:rv .4s cubic-bezier(.2,.7,.2,1) both}
+}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
+/*/anim*/
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid #D5A64B;outline-offset:2px}
+/*resp*/
+img{max-width:100%}
+.burger{display:none}
+@media (max-width: 960px){
+.w{padding-left:20px!important;padding-right:20px!important}
+h1{font-size:clamp(32px,8.5vw,56px)!important;line-height:1.08!important}
+h2[style*="font-size: 3"],h2[style*="font-size: 4"],h2[style*="font-size: 5"],h2[style*="font-size: 6"]{font-size:clamp(26px,6.8vw,40px)!important}
+h3[style*="font-size: 3"],h3[style*="font-size: 4"]{font-size:24px!important}
+p[style*="font-size: 4"]{font-size:26px!important}
+section[style*="padding: 1"],section[style*="padding: 9"],section[style*="padding: 8"],section[style*="padding: 7"],section[style*="padding: 6"]{padding-top:56px!important;padding-bottom:56px!important}
+[style*="grid-template-columns"]:not([style*="auto-fit"]):not([style*="auto-fill"]):not(.keep){grid-template-columns:1fr!important}
+[style*="grid-row: span"],[style*="grid-column: span"]{grid-row:auto!important;grid-column:auto!important}
+[style*="grid-template-rows"]{grid-template-rows:none!important}
+[style*="gap: 80px"],[style*="gap: 64px"],[style*="gap: 56px"],[style*="gap: 48px"]{gap:28px!important}
+[style*="justify-content: space-between"]{flex-wrap:wrap}
+nav[aria-label="Navigation principale"]{display:none!important}
+.burger{display:grid!important;place-items:center;width:44px;height:44px;border:1px solid #DCD8CC;background:#FFFFFF;color:#24452F}
+.hide-m{display:none!important}
+}
+@media (max-width: 600px){
+div[style*="display: flex"]:not([role="tablist"]),span[style*="display: flex"]{flex-wrap:wrap}
+[style*="min-width: 3"],[style*="min-width: 4"]{min-width:0!important}
+}
+/*/resp*/
+</style>
+</helmet>
+
+
+<div style="width: 100%; background: #FFFFFF">
+<dc-import name="Header" active="Actualités" hint-size="100%,124px"></dc-import>
+
+<article>
+<header style="padding: 48px 0 32px">
+  <div class="w" style="display: flex; flex-direction: column; gap: 18px; max-width: 960px">
+    <nav aria-label="Fil d'Ariane" style="font-size: 14px; color: #5C625C; display: flex; flex-wrap: wrap; gap: 8px; align-items: center"><a href="Main.dc.html">Accueil</a><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m9 6 6 6-6 6"/></svg><a href="Actualites.dc.html">Actualités</a><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m9 6 6 6-6 6"/></svg><span>{{ a.cat }}</span></nav>
+    <div style="display: flex; gap: 10px; align-items: center"><span style="padding: 4px 12px; border-radius: 0; background: #E6ECE4; color: #24452F; font-size: 13px; font-weight: 700">{{ a.cat }}</span><span style="padding: 4px 12px; border-radius: 0; background: #F2F4F1; color: #855630; font-size: 13px; font-weight: 700">{{ a.theme }}</span></div>
+    <h1 style="font-size: 46px; line-height: 1.1">{{ a.title }}</h1>
+    <p style="font-size: 20px; color: #4A504A">{{ a.dek }}</p>
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; align-items: center; padding-top: 18px; border-top: 1px solid #DCD8CC">
+      <div style="display: flex; gap: 14px; align-items: center"><span style="width: 48px; height: 48px; border-radius: 0; background: #24452F; color: #FFFFFF; display: grid; place-items: center; font-weight: 700">CP</span><div style="line-height: 1.4"><b style="display: block">{{ a.author }}</b><span style="font-size: 14px; color: #5C625C">{{ a.meta }}</span></div></div>
+      <div style="display: flex; gap: 8px; align-items: center"><span style="font-size: 14px; color: #5C625C; margin-right: 4px">Partager</span>
+        <a href="#" aria-label="Partager sur Facebook" style="width: 44px; height: 44px; border-radius: 0; border: 1px solid #DCD8CC; background: #FFFFFF; display: grid; place-items: center; color: #24452F; font-weight: 700; font-size: 15px">f</a>
+        <a href="#" aria-label="Partager sur LinkedIn" style="width: 44px; height: 44px; border-radius: 0; border: 1px solid #DCD8CC; background: #FFFFFF; display: grid; place-items: center; color: #24452F; font-weight: 700; font-size: 14px">in</a>
+        <a href="#" aria-label="Partager sur WhatsApp" style="width: 44px; height: 44px; border-radius: 0; border: 1px solid #DCD8CC; background: #FFFFFF; display: grid; place-items: center; color: #24452F"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z"/></svg></a>
+        <a href="#" aria-label="Partager par e-mail" style="width: 44px; height: 44px; border-radius: 0; border: 1px solid #DCD8CC; background: #FFFFFF; display: grid; place-items: center; color: #24452F"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        <button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 0; border: 1px solid #DCD8CC; background: #FFFFFF; color: #24452F; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Copier le lien</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="w" style="max-width: 1200px">
+  <figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+    <img src="{{ a.img }}" alt="{{ a.alt }}" style="width: 100%; aspect-ratio: 21 / 9; object-fit: cover; border-radius: 0; display: block">
+    <figcaption style="font-size: 13px; color: #5C625C">[Légende et crédit photo]</figcaption>
+  </figure>
+</div>
+
+<div class="w" style="display: flex; flex-wrap: wrap; gap: 56px; padding-top: 48px; padding-bottom: 88px; align-items: flex-start">
+  <div style="flex: 1 1 620px; min-width: 0; max-width: 720px; display: flex; flex-direction: column; gap: 22px; font-size: 18px; line-height: 1.75">
+    <p style="font-size: 21px; line-height: 1.6; color: #24452F">{{ a.lead }}</p>
+    <sc-for list="{{ a.blocks }}" as="b" hint-placeholder-count="4">
+      <sc-if value="{{ b.isH }}" hint-placeholder-val="{{ false }}"><h2 style="font-size: 28px; margin-top: 12px">{{ b.text }}</h2></sc-if>
+      <sc-if value="{{ b.isP }}" hint-placeholder-val="{{ true }}"><p>{{ b.text }}</p></sc-if>
+    </sc-for>
+    <sc-if value="{{ a.hasFigs }}" hint-placeholder-val="{{ true }}">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px">
+        <sc-for list="{{ a.figs }}" as="f" hint-placeholder-count="3">
+          <div style="{{ f.box }}"><b style="{{ f.numStyle }}">{{ f.num }}</b><span style="{{ f.txtStyle }}">{{ f.txt }}</span></div>
+        </sc-for>
+      </div>
+    </sc-if>
+    <sc-for list="{{ a.after }}" as="b" hint-placeholder-count="2">
+      <sc-if value="{{ b.isH }}" hint-placeholder-val="{{ false }}"><h2 style="font-size: 28px; margin-top: 12px">{{ b.text }}</h2></sc-if>
+      <sc-if value="{{ b.isP }}" hint-placeholder-val="{{ true }}"><p>{{ b.text }}</p></sc-if>
+    </sc-for>
+    <blockquote style="margin: 8px 0; padding: 6px 0 6px 24px; border-left: 4px solid #D5A64B; font-family: Manrope,system-ui,sans-serif; font-size: 24px; line-height: 1.4; color: #24452F">{{ a.quote }}</blockquote>
+    <div style="display: flex; flex-wrap: wrap; gap: 16px 20px; align-items: center; padding: 22px 24px; border-radius: 0; background: #E6ECE4; line-height: 1.4">
+      <span style="flex: none; width: 52px; height: 60px; border-radius: 0; background: #FFFFFF; color: #B3261E; display: grid; place-items: center; font-size: 12px; font-weight: 700">{{ a.docType }}</span>
+      <div style="flex: 1 1 260px; min-width: 0"><b style="display: block; font-size: 17px">{{ a.doc }}</b><span style="font-size: 14px; color: #4A504A">{{ a.docMeta }}</span></div>
+      <a class="b bv" href="{{ a.docHref }}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg> {{ a.docCta }}</a>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 10px">
+      <sc-for list="{{ a.tags }}" as="t" hint-placeholder-count="4">
+        <a href="Recherche.dc.html" style="padding: 6px 14px; border-radius: 0; border: 1px solid #DCD8CC; background: #FFFFFF; font-size: 14px; color: #24452F">{{ t.label }}</a>
+      </sc-for>
+    </div>
+  </div>
+
+  <aside style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+    <section class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 14px">
+      <h2 style="font-size: 20px">Documents joints</h2>
+      <a href="{{ a.docHref }}" style="display: flex; gap: 12px; align-items: center; color: #303630"><span style="flex: none; width: 40px; height: 48px; border-radius: 0; background: #F2F4F1; color: #B3261E; display: grid; place-items: center; font-size: 11px; font-weight: 700">{{ a.docType }}</span><span style="display: flex; flex-direction: column; line-height: 1.35"><b style="font-size: 15px">{{ a.doc }}</b><span style="font-size: 13px; color: #5C625C">{{ a.docMeta }}</span></span></a>
+    </section>
+    <section class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 4px">
+      <h2 style="font-size: 20px; margin-bottom: 8px">Articles récents</h2>
+      <sc-for list="{{ others }}" as="o" hint-placeholder-count="3">
+        <a href="{{ o.href }}" style="padding: 12px 0; border-bottom: 1px solid #DCD8CC; display: flex; flex-direction: column; color: #303630; line-height: 1.4"><b style="font-size: 15px">{{ o.title }}</b><span style="font-size: 13px; color: #5C625C">{{ o.date }}</span></a>
+      </sc-for>
+    </section>
+    <section style="padding: 24px; border-radius: 0; background: #24452F; color: #FFFFFF; display: flex; flex-direction: column; gap: 12px">
+      <h2 style="font-size: 20px; color: #FFFFFF">Restez informé·e</h2>
+      <label for="a-nl" style="font-size: 14px; color: #EEEBE2">Votre adresse e-mail</label>
+      <input id="a-nl" type="email" placeholder="nom@exemple.ci" style="min-height: 46px; padding: 0 16px; border-radius: 0; border: 0; font: inherit; font-size: 15px">
+      <button class="b bo" type="button">Je m'abonne</button>
+    </section>
+  </aside>
+</div>
+</article>
+
+<section style="padding: 72px 0 88px; background: #F2F4F1">
+  <div class="w" style="display: flex; flex-direction: column; gap: 28px">
+    <h2 style="font-size: 32px">À lire aussi</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
+      <sc-for list="{{ others }}" as="o" hint-placeholder-count="3">
+        <a href="{{ o.href }}" style="background: #FFFFFF; border-radius: 0; overflow: hidden; display: flex; flex-direction: column; color: #303630"><img src="{{ o.img }}" alt="{{ o.alt }}" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block"><div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px"><span class="ey">{{ o.cat }}</span><h3 style="font-size: 20px">{{ o.title }}</h3><span style="font-size: 13px; color: #5C625C">{{ o.date }}</span></div></a>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"art":{"editor":"enum","options":["couts","prix","alerte","giz","recolte"],"default":"couts"},"$preview":{"width":1440,"height":3400}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const B = '/_blob/';
+    const H = (t) => ({ isH: true, isP: false, text: t });
+    const P = (t) => ({ isH: false, isP: true, text: t });
+    const ART = {
+      couts: {
+        href: 'Article.dc.html', cat: 'Étude', theme: 'Prix et revenus', date: '21 juillet 2026', read: '3 min',
+        title: 'Rapport d\u2019étude sur les coûts de production du cacao en Côte d\u2019Ivoire',
+        dek: 'Les producteurs de cacao couvrent-ils réellement leurs coûts de production ?',
+        img: B + '20d98cb7da001d249a649920fc1c045b', alt: 'Producteur tenant une cabosse de cacao',
+        lead: 'La Côte d\u2019Ivoire est le premier producteur mondial de cacao. Pourtant, derrière chaque kilogramme de fèves se cache une réalité économique souvent méconnue.',
+        blocks: [P('Une étude menée en 2025 dans 125 plantations réparties dans 13 départements et 8 régions met en lumière le coût réel de production du cacao selon trois scénarios de valorisation de la main-d\u2019œuvre familiale.'), H('Les principaux résultats')],
+        figs: [['1 322 FCFA/kg', 'avec le travail familial valorisé à 3 000 FCFA par jour'], ['1 522 FCFA/kg', 'avec ce travail rémunéré à 5 000 FCFA par jour'], ['2 022 FCFA/kg', 'à 10 000 FCFA par jour, dans les zones fortement touchées par l\u2019orpaillage']],
+        after: [H('Le cadre de l\u2019étude'), P('Cette étude a été initiée par INADES-Formation Côte d\u2019Ivoire dans le cadre du projet « Renforcement de la société civile pour la durabilité et la bonne gouvernance de la filière cacao en Côte d\u2019Ivoire ». Le projet est cofinancé par l\u2019Union européenne et mis en œuvre par un consortium composé d\u2019INADES-Formation Côte d\u2019Ivoire, d\u2019IDEF, de Solidaridad, d\u2019INKOTA et de Fern.')],
+        doc: 'Rapport complet : coûts de production du cacao', docType: 'PDF', docMeta: 'PDF · [X] pages · [X] Mo', docCta: 'Télécharger le rapport', docHref: 'Document.dc.html',
+        tags: ['Revenu décent', 'Filière cacao', 'Durabilité', 'Agriculture'],
+      },
+      prix: {
+        href: 'ArticlePrix.dc.html', cat: 'Communiqué', theme: 'Prix et revenus', date: '5 mars 2026', read: '2 min',
+        title: 'Crise de la campagne cacao 2025-2026 : la PICD appelle à un dialogue urgent et à un plan de sauvetage du mouvement coopératif',
+        dek: 'Communication de la PICD relative à l\u2019annonce du prix d\u2019achat bord champ de la campagne intermédiaire 2025-2026.',
+        img: B + '2f97b5d37ea8b5ba5c5f2e86c2bd5679', alt: 'Cabosses de cacao mûres',
+        lead: 'L\u2019annonce de la campagne intermédiaire intervient dans un contexte marqué par une campagne principale difficile, au cours de laquelle la commercialisation intérieure du cacao a été bloquée.',
+        blocks: [P('Ce blocage a créé des stocks importants dans les magasins des coopératives et laissé de nombreux producteurs dans l\u2019incapacité de vendre leur production.'), H('Une perte estimée à plus de 30 milliards FCFA')],
+        figs: [['30 Mds FCFA', 'de perte nette estimée pour les coopératives membres'], ['2 800 FCFA', 'prix d\u2019achat du stock actuel, par kilogramme'], ['1 300 FCFA', 'prix usine auquel ce stock risque d\u2019être vendu']],
+        after: [P('Ce chiffre ne prend pas en compte les dépenses de gestion et d\u2019entretien des stocks, nécessaires pour éviter une dégradation importante de la qualité des fèves.'), P('Pour rappel, la campagne principale 2025-2026 devait couvrir la période du 1er octobre 2025 au 31 mars 2026. Si le changement de ce calendrier relève d\u2019une nécessité liée au marché mondial, il n\u2019est pas acceptable que le préjudice qui en résulte soit à la charge unique des producteurs et des sociétés coopératives.'), H('Ce que demande la PICD'), P('La PICD appelle les autorités à ouvrir dans les meilleurs délais un dialogue inclusif et à mettre en place un plan de sauvetage, pour éviter la disparition du mouvement coopératif, acteur clé de la filière cacao en Côte d\u2019Ivoire.')],
+        doc: 'Communication de la PICD, mars 2026', docType: 'PDF', docMeta: 'PDF · [X] Ko', docCta: 'Télécharger la communication', docHref: 'Document.dc.html',
+        tags: ['Prix bord champ', 'Coopératives', 'Campagne 2025-2026', 'Plaidoyer'],
+      },
+      alerte: {
+        href: 'ArticleAlerte.dc.html', cat: 'Alerte', theme: 'Commercialisation', date: '16 décembre 2025', read: '3 min',
+        title: 'La PICD alerte sur des dysfonctionnements dans la campagne cacao 2025-2026',
+        dek: 'Deux mois après le lancement de la campagne, la plateforme exprime de vives inquiétudes pour les producteurs.',
+        img: B + 'a909c5244a0bb94114916cf365b57c73', alt: 'Producteur récoltant des cabosses',
+        lead: 'Deux mois après le lancement de la campagne cacao 2025-2026, la PICD exprime de vives inquiétudes face à plusieurs dysfonctionnements qui affectent la commercialisation du cacao et fragilisent les producteurs.',
+        blocks: [H('Des retards qui bloquent les paiements'), P('Lors d\u2019une conférence de presse tenue le 4 décembre 2025 à Yamoussoukro, la PICD a dénoncé des retards anormaux dans la validation des connaissements et le déchargement au port. Les camions sont immobilisés et les paiements aux planteurs bloqués.'), P('Ces lenteurs favorisent les circuits de commercialisation illégaux : certains producteurs, confrontés à des urgences financières, sont contraints de vendre leur cacao en dehors des circuits officiels.'), H('Un prix réel sous le prix officiel')],
+        figs: [],
+        after: [P('La PICD relève une hausse des refoulements pour défaut de qualité, des pratiques frauduleuses comme le mélange de cacao de différentes traites, et des réfactions abusives par sac. Le prix réel tombe ainsi sous le prix officiel de 2 800 FCFA/kg.'), P('Elle déplore aussi le manque de mécanismes de financement adaptés aux coopératives et aux producteurs, et appelle à un meilleur accès au crédit et à un rôle accru du Conseil Café-Cacao comme garant.'), H('Les recommandations de la PICD'), P('Accélérer les opérations portuaires, renforcer les contrôles de qualité, de pesée et de prix, et appuyer la professionnalisation des coopératives. La PICD invite les autorités à agir rapidement pour préserver la stabilité de la filière et les revenus des producteurs.')],
+        doc: 'Communiqué de presse du 4 décembre 2025', docType: 'PDF', docMeta: 'PDF · [X] Ko', docCta: 'Télécharger le communiqué', docHref: 'Document.dc.html',
+        tags: ['Campagne 2025-2026', 'Commercialisation', 'Prix bord champ', 'Coopératives'],
+      },
+      giz: {
+        href: 'ArticleGiz.dc.html', cat: 'Étude', theme: 'Coopératives', date: '25 novembre 2025', read: '4 min',
+        title: 'Étude comparative sur le mouvement coopératif dans le secteur cacao en Côte d\u2019Ivoire et au Ghana',
+        dek: 'Gouvernance, services aux membres et besoins de soutien des coopératives dans les deux premiers pays producteurs.',
+        img: B + '67e5b5c4ad625fd126ec4885379c3377', alt: 'Table ronde lors d\u2019une conférence sur le cacao',
+        lead: 'Cette étude s\u2019inscrit dans un contexte de transformations majeures du cacao, au niveau local comme international.',
+        blocks: [P('La Côte d\u2019Ivoire et le Ghana ont un parcours historique semblable dans la culture du cacao, en grande partie fondé sur les migrations et la déforestation. Pour la commercialisation, les deux filières partagent un « board » qui régule les prix au producteur, mais montrent des différences significatives.'), P('En Côte d\u2019Ivoire, l\u2019achat aux planteurs est resté relativement libre, ouvert à des traitants et pisteurs, tandis que les politiques publiques ont tôt promu les groupements à vocation coopérative. Au Ghana, le COCOBOD a longtemps gardé le monopole de l\u2019achat, avant d\u2019introduire les Licensed Buying Companies.'), H('Deux mouvements coopératifs très différents')],
+        figs: [['20 à 50 %', 'des producteurs ivoiriens affiliés à une coopérative'], ['≈ 40 %', 'des producteurs ghanéens membres d\u2019une coopérative']],
+        after: [H('Le défi du RDUE et de l\u2019ARS 1000'), P('Le règlement européen sur la déforestation impose une traçabilité renforcée jusqu\u2019au champ d\u2019origine. Il met une forte pression sur les petits producteurs. Les coopératives deviennent des acteurs clés de la conformité collective, alors qu\u2019elles sont encore souvent dans un « clair-obscur » sur la traçabilité des fèves.'), P('L\u2019étude analyse donc le mouvement coopératif dans les deux pays, pour comparer la gouvernance interne, les défis des services clés et les besoins de soutien des coopératives.')],
+        doc: 'Rapport de l\u2019étude comparative', docType: 'PDF', docMeta: 'PDF · [X] pages · [X] Mo', docCta: 'Télécharger le rapport', docHref: 'Document.dc.html',
+        tags: ['Coopératives', 'Ghana', 'RDUE', 'ARS 1000'],
+      },
+      recolte: {
+        href: 'ArticleRecolte.dc.html', cat: 'Revue de presse', theme: 'Marché', date: '[date à confirmer]', read: '2 min',
+        title: 'Côte d\u2019Ivoire : récolte de cacao attendue en hausse de 25 % en 2024-2025',
+        dek: 'Une production attendue à près de 2,2 millions de tonnes, portée par des pluies favorables.',
+        img: B + 'f836a74b5b0d47311b3f5c35fb999f4b', alt: 'Productrice portant son enfant dans une cacaoyère',
+        lead: 'En Côte d\u2019Ivoire, la production de cacao est attendue à près de 2,2 millions de tonnes au cours de la campagne 2024-2025, selon des sources proches du régulateur citées par Bloomberg.',
+        blocks: [],
+        figs: [['2,2 Mt', 'de production attendue en 2024-2025'], ['+25 %', 'par rapport à la récolte 2023-2024 (1,75 Mt)'], ['1 800 FCFA', 'prix bord champ de la campagne principale, en hausse de 20 %']],
+        after: [P('Cette perspective s\u2019explique par des conditions climatiques favorables, notamment les fortes pluies des dernières semaines.'), P('Mais les conditions extrêmes en Afrique de l\u2019Ouest et centrale pourraient peser sur l\u2019approvisionnement mondial : les inondations au Nigeria et au Cameroun risquent d\u2019entraîner des maladies comme la pourriture brune et d\u2019affecter la qualité des fèves.'), P('Les cours de la fève ont déjà grimpé de plus de 75 % depuis le début de l\u2019année, à plus de 7 300 dollars la tonne à la Bourse de New York.')],
+        doc: 'Article source (Bloomberg)', docType: 'LIEN', docMeta: 'Lien externe', docCta: 'Lire la source', docHref: '#',
+        tags: ['Marché', 'Production', 'Prix', 'Climat'],
+      },
+    };
+    const key = ART[this.props.art] ? this.props.art : 'couts';
+    const a = ART[key];
+    const figs = a.figs.map((f, i) => {
+      const dark = i === a.figs.length - 1 && a.figs.length === 3;
+      return {
+        num: f[0], txt: f[1],
+        box: 'padding: 22px; border-radius: 0; display: flex; flex-direction: column; gap: 6px; line-height: 1.4; box-sizing: border-box; ' + (dark ? 'background: #24452F; border: 1px solid #24452F' : 'background: #FFFFFF; border: 1px solid #DCD8CC'),
+        numStyle: 'font-family: Manrope,system-ui,sans-serif; font-size: 26px; color: ' + (dark ? '#E2BD6E' : '#24452F'),
+        txtStyle: 'font-size: 15px; color: ' + (dark ? '#EEEBE2' : '#4A504A'),
+      };
+    });
+    const ORDER = ['couts', 'prix', 'alerte', 'giz', 'recolte'];
+    const others = ORDER.filter((k) => k !== key).slice(0, 3).map((k) => ({ href: ART[k].href, title: ART[k].title, date: ART[k].date, cat: ART[k].cat, img: ART[k].img, alt: ART[k].alt }));
+    return {
+      a: Object.assign({}, a, {
+        author: key === 'recolte' ? 'Revue de presse PICD' : '[Nom de l\u2019auteur]',
+        meta: 'Cellule communication PICD · ' + a.date + ' · ' + a.read + ' de lecture',
+        quote: '[Citation d\u2019un responsable de la PICD]',
+        tags: a.tags.map((t) => ({ label: t })),
+        figs, hasFigs: figs.length > 0,
+      }),
+      others,
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PICD · Médias</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#303630;background:#FFFFFF;line-height:1.6}
+a{color:#24452F;text-decoration:none}a:hover{color:#496B4C}
+h1,h2,h3,h4{font-family:Manrope,system-ui,sans-serif;color:#24452F;margin:0;line-height:1.15;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+.w{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.ey{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#855630}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 22px;min-height:46px;border-radius:0;font-weight:600;font-size:15px;box-sizing:border-box;white-space:nowrap;border:0;cursor:pointer;font-family:inherit}
+.bo{background:#D5A64B;color:#24452F}.bo:hover{background:#E2BD6E;color:#24452F}
+.bv{background:#24452F;color:#fff}.bv:hover{background:#496B4C;color:#fff}
+.bi{border:1.5px solid rgba(255,255,255,.6);color:#fff;background:transparent}.bi:hover{background:rgba(255,255,255,.12);color:#fff}
+.bc{border:1.5px solid #24452F;color:#24452F;background:transparent}.bc:hover{background:#F2F4F1;color:#24452F}
+.lk{font-weight:600;display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.card{background:#fff;border:1px solid #DCD8CC;border-radius:0;box-sizing:border-box}
+.slot{background:#E6EAE4;color:#5C625C;font-size:13px;display:grid;place-items:center;text-align:center}
+/*anim*/
+@property --n{syntax:'<integer>';initial-value:0;inherits:false}
+.cnt{--n:var(--to);counter-reset:n var(--n);font-variant-numeric:tabular-nums}
+.cnt::after{content:counter(n)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@keyframes rv{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fd{from{opacity:0}to{opacity:1}}
+@keyframes zi{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+@keyframes cnt{from{--n:0}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08)}100%{transform:none;opacity:1}}
+@media (prefers-reduced-motion: no-preference){
+.b{transition:background-color .2s ease,color .2s ease,transform .15s ease,box-shadow .2s ease}
+.b:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 #D5A64B}.bo:hover{box-shadow:4px 4px 0 #24452F}
+.b:active{transform:none;box-shadow:none}
+.b svg,.lk svg{transition:transform .2s ease}
+.b:hover svg,.lk:hover svg,a:hover>.lk svg{transform:translateX(3px)}
+a.card,a[class~="card"]{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,border-color .2s ease}
+a.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(36,69,47,.12);border-color:#C9C4B5}
+a[style*="overflow: hidden"]>img,a.card>img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+a[style*="overflow: hidden"]:hover>img,a.card:hover>img{transform:scale(1.04)}
+[role="tab"],[aria-pressed]{transition:background-color .2s ease,color .2s ease,border-color .25s ease,box-shadow .2s ease}
+input,select,textarea{transition:border-color .2s ease,box-shadow .2s ease}
+h1{animation:rv .7s cubic-bezier(.2,.7,.2,1) both}
+h1+p{animation:rv .7s .12s cubic-bezier(.2,.7,.2,1) both}
+h1+p+div,h1+p+a{animation:rv .7s .24s cubic-bezier(.2,.7,.2,1) both}
+h1+p+div+div,h1+p+a+a{animation:rv .7s .36s cubic-bezier(.2,.7,.2,1) both}
+h1~nav,nav+h1~nav{animation:fd .5s both}
+.hero-img{animation:zi .9s .15s cubic-bezier(.2,.7,.2,1) both}
+.cnt{animation:cnt 1.6s .4s cubic-bezier(.2,.7,.2,1) both}
+.card{animation:rv .6s cubic-bezier(.2,.7,.2,1) both}
+:is(div,section)>.card:nth-child(2){animation-delay:.07s}
+:is(div,section)>.card:nth-child(3){animation-delay:.14s}
+:is(div,section)>.card:nth-child(4){animation-delay:.21s}
+:is(div,section)>.card:nth-child(5){animation-delay:.28s}
+:is(div,section)>.card:nth-child(n+6){animation-delay:.35s}
+[role="dialog"]{animation:fd .25s ease both}
+[role="dialog"] figure{animation:zi .35s cubic-bezier(.2,.7,.2,1) both}
+[role="tabpanel"]{animation:fd .35s ease both}
+[role="alert"]{animation:rv .4s cubic-bezier(.2,.7,.2,1) both}
+}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
+/*/anim*/
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid #D5A64B;outline-offset:2px}
+/*illus*/
+.hero-ill{position:absolute;top:50%;right:max(32px,calc((100% - 1200px) / 2 + 32px));transform:translateY(-50%);pointer-events:none;opacity:.95}
+.hero-ill svg{display:block}
+@keyframes ilf{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes ils{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes ilw{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes ilp{0%,100%{opacity:.5;transform:scale(.85)}50%{opacity:1;transform:scale(1.1)}}
+@keyframes ilr{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(1.8)}}
+@keyframes ild{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+@keyframes ilx{to{stroke-dashoffset:-48}}
+@keyframes ilfly{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(-10px,8px) rotate(-4deg)}}
+@media (prefers-reduced-motion: no-preference){
+.il-float{animation:ilf 6s ease-in-out infinite}
+.il-sway{transform-origin:110px 120px;animation:ils 5s ease-in-out infinite}
+.il-wave{animation:ilw 2.4s ease-in-out infinite}
+.il-pulse{transform-box:fill-box;transform-origin:center;animation:ilp 2.6s ease-in-out infinite}
+.il-ring{transform-box:fill-box;transform-origin:center;animation:ilr 2.6s ease-out infinite}
+.il-drop{animation:ild 3.2s ease-in-out infinite}
+.il-draw{animation:ilx 3s linear infinite}
+.il-fly{animation:ilfly 5s ease-in-out infinite}
+.il-d2{animation-delay:-1.2s}.il-d3{animation-delay:-2.4s}
+}
+@media (max-width: 900px){.hero-ill{display:none}}
+/*/illus*/
+/*resp*/
+img{max-width:100%}
+.burger{display:none}
+@media (max-width: 960px){
+.w{padding-left:20px!important;padding-right:20px!important}
+h1{font-size:clamp(32px,8.5vw,56px)!important;line-height:1.08!important}
+h2[style*="font-size: 3"],h2[style*="font-size: 4"],h2[style*="font-size: 5"],h2[style*="font-size: 6"]{font-size:clamp(26px,6.8vw,40px)!important}
+h3[style*="font-size: 3"],h3[style*="font-size: 4"]{font-size:24px!important}
+p[style*="font-size: 4"]{font-size:26px!important}
+section[style*="padding: 1"],section[style*="padding: 9"],section[style*="padding: 8"],section[style*="padding: 7"],section[style*="padding: 6"]{padding-top:56px!important;padding-bottom:56px!important}
+[style*="grid-template-columns"]:not([style*="auto-fit"]):not([style*="auto-fill"]):not(.keep){grid-template-columns:1fr!important}
+[style*="grid-row: span"],[style*="grid-column: span"]{grid-row:auto!important;grid-column:auto!important}
+[style*="grid-template-rows"]{grid-template-rows:none!important}
+[style*="gap: 80px"],[style*="gap: 64px"],[style*="gap: 56px"],[style*="gap: 48px"]{gap:28px!important}
+[style*="justify-content: space-between"]{flex-wrap:wrap}
+nav[aria-label="Navigation principale"]{display:none!important}
+.burger{display:grid!important;place-items:center;width:44px;height:44px;border:1px solid #DCD8CC;background:#FFFFFF;color:#24452F}
+.hide-m{display:none!important}
+}
+@media (max-width: 600px){
+div[style*="display: flex"]:not([role="tablist"]),span[style*="display: flex"]{flex-wrap:wrap}
+[style*="min-width: 3"],[style*="min-width: 4"]{min-width:0!important}
+}
+/*/resp*/
+</style>
+</helmet>
+
+<div style="width: 100%; background: #FFFFFF">
+<dc-import name="Header" active="Médias" hint-size="100%,124px"></dc-import>
+<section style="position: relative; overflow: hidden; border-radius: 0; background: linear-gradient(120deg, #1A3323 0%, #24452F 55%, #24452F 100%); color: #FFFFFF; padding: 56px 0 64px">
+<div aria-hidden="true" class="hero-ill"><svg width="340" height="230" viewBox="0 0 340 230" fill="none" stroke-linecap="round" stroke-linejoin="round"><g class="il-float il-d2" transform="rotate(-8 120 120)"><rect x="60" y="60" width="120" height="96" stroke="rgba(255,255,255,.55)" stroke-width="2"/><path d="M70 140l30-30 24 22 16-14 30 22" stroke="rgba(255,255,255,.55)" stroke-width="1.8"/></g>
+<g class="il-float"><rect x="130" y="76" width="150" height="104" fill="#24452F" stroke="#E2BD6E" stroke-width="2.2"/><rect x="176" y="62" width="44" height="14" stroke="#E2BD6E" stroke-width="2"/><circle cx="205" cy="128" r="30" stroke="#8FB08F" stroke-width="2.2"/><circle class="il-pulse" cx="205" cy="128" r="12" stroke="#E2BD6E" stroke-width="2"/><circle cx="262" cy="94" r="4" fill="#E2BD6E"/></g></svg></div>
+  <div class="w" style="display: flex; flex-direction: column; gap: 14px">
+    <nav aria-label="Fil d'Ariane" style="font-size: 14px; color: #C9C4B5; display: flex; gap: 8px; align-items: center"><a href="Main.dc.html" style="color: #C9C4B5">Accueil</a><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m9 6 6 6-6 6"/></svg><b style="color: #E2BD6E">Médias</b></nav>
+    <h1 style="color: #FFFFFF; font-size: 48px">Médias</h1>
+    <p style="font-size: 18px; color: #EEEBE2; max-width: 720px">Photos des activités de la PICD et de ses membres sur le terrain.</p>
+  </div>
+</section>
+
+<section style="position: relative; padding: 48px 0 88px">
+  <div class="w" style="display: flex; flex-direction: column; gap: 24px">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
+      <div role="group" aria-label="Albums" style="display: flex; flex-wrap: wrap; gap: 8px">
+        <sc-for list="{{ albums }}" as="al" hint-placeholder-count="4">
+          <button type="button" aria-pressed="{{ al.on }}" onClick="{{ al.pick }}" style="{{ al.style }}">{{ al.label }}</button>
+        </sc-for>
+      </div>
+      <p style="font-size: 14px; color: #5C625C">{{ count }} · cliquez sur une photo pour l'agrandir</p>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 220px; grid-auto-flow: dense; gap: 16px">
+      <sc-for list="{{ photos }}" as="p" hint-placeholder-count="8">
+        <button type="button" onClick="{{ p.open }}" aria-label="{{ p.label }}" style="{{ p.cell }}">
+          <img src="{{ p.src }}" alt="{{ p.alt }}" style="width: 100%; height: 100%; object-fit: cover; display: block">
+          <span style="position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 14px 12px; background: linear-gradient(transparent, rgba(23,44,31,.85)); color: #FFFFFF; font-size: 13px; text-align: left; line-height: 1.35">{{ p.cap }}</span>
+        </button>
+      </sc-for>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; padding: 20px 24px; border: 1px dashed #C9C4B5; border-radius: 0; background: #FFFFFF">
+      <span style="flex: none; width: 44px; height: 44px; border-radius: 0; background: #F2F4F1; color: #855630; display: grid; place-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h5"/></svg></span>
+      <p style="flex: 1 1 420px; font-size: 14px; color: #4A504A"><b style="color: #24452F">Note de conception :</b> la rubrique Vidéos n'apparaît que si la PICD dispose de vidéos. Chaque photo affiche une légende, une date, un lieu et un crédit ; les originaux en haute définition sont à fournir avec leurs droits d'usage.</p>
+    </div>
+  </div>
+
+  <sc-if value="{{ lb }}" hint-placeholder-val="{{ false }}">
+    <div role="dialog" aria-modal="true" aria-label="Visionneuse de photos" style="position: absolute; inset: 0; z-index: 10; background: rgba(16,28,20,.94); display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding: 32px 24px; box-sizing: border-box">
+      <div style="width: 100%; max-width: 1100px; display: flex; justify-content: space-between; align-items: center; color: #FFFFFF; padding-bottom: 16px">
+        <span style="font-size: 14px; color: #C9C4B5">{{ cur.pos }}</span>
+        <button type="button" onClick="{{ close }}" aria-label="Fermer la visionneuse" style="min-height: 44px; padding: 0 18px; border-radius: 0; border: 1.5px solid rgba(255,255,255,.6); background: transparent; color: #FFFFFF; font: inherit; font-weight: 600; cursor: pointer">Fermer ✕</button>
+      </div>
+      <div style="width: 100%; max-width: 1100px; display: flex; align-items: center; gap: 16px">
+        <button type="button" onClick="{{ prev }}" aria-label="Photo précédente" style="flex: none; width: 52px; height: 52px; border-radius: 0; border: 0; background: #FFFFFF; color: #24452F; display: grid; place-items: center; cursor: pointer"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m15 6-6 6 6 6"/></svg></button>
+        <figure style="flex: 1; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 14px">
+          <img src="{{ cur.src }}" alt="{{ cur.alt }}" style="width: 100%; height: 560px; object-fit: contain; display: block; border-radius: 0; background: #0E1A12">
+          <figcaption style="color: #FFFFFF; display: flex; flex-direction: column; gap: 4px"><b style="font-size: 18px">{{ cur.cap }}</b><span style="font-size: 14px; color: #C9C4B5">{{ cur.meta }}</span></figcaption>
+        </figure>
+        <button type="button" onClick="{{ next }}" aria-label="Photo suivante" style="flex: none; width: 52px; height: 52px; border-radius: 0; border: 0; background: #FFFFFF; color: #24452F; display: grid; place-items: center; cursor: pointer"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m9 6 6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </sc-if>
+</section>
+<dc-import name="Footer" hint-size="100%,470px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1700}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const st = this.state || {};
+    const alb = st.alb || 'Toutes';
+    const B = '/_blob/';
+    const ALL = [
+      ['Ateliers et rencontres', B + '161b931fdd6bbb8ce8e39a1ada1c1098', 'Atelier de lancement du projet de renforcement de la société civile', '21 septembre 2023 · Abidjan · [crédit photo]', 2, 2],
+      ['Sur le terrain', B + '598fb0eec123ac6da8be6380f04735bc', 'Productrice dans une cacaoyère', '[date] · [lieu] · [crédit photo]', 1, 2],
+      ['Sur le terrain', B + '20d98cb7da001d249a649920fc1c045b', 'Producteur tenant une cabosse de cacao', '[date] · [lieu] · [crédit photo]', 1, 1],
+      ['Sur le terrain', B + '2f97b5d37ea8b5ba5c5f2e86c2bd5679', 'Cabosses de cacao mûres', '[date] · [lieu] · [crédit photo]', 1, 1],
+      ['Événements', B + '67e5b5c4ad625fd126ec4885379c3377', 'Table ronde lors d’une conférence sur le cacao', '[date] · [lieu] · [crédit photo]', 2, 1],
+      ['Sur le terrain', B + 'a909c5244a0bb94114916cf365b57c73', 'Récolte des cabosses', '[date] · [lieu] · [crédit photo]', 1, 1],
+      ['Sur le terrain', B + 'f836a74b5b0d47311b3f5c35fb999f4b', 'Productrice et son enfant', '[date] · [lieu] · [crédit photo]', 1, 1],
+    ];
+    const ALBS = ['Toutes', 'Ateliers et rencontres', 'Événements', 'Sur le terrain'];
+    const list = ALL.filter((p) => alb === 'Toutes' || p[0] === alb);
+    const lb = st.lb === undefined || st.lb === null ? null : Math.min(st.lb, list.length - 1);
+    const photos = list.map(([a, src, cap, meta, w, h], i) => ({
+      src, alt: cap, cap, label: 'Agrandir : ' + cap,
+      open: () => this.setState({ lb: i }),
+      cell: 'position: relative; padding: 0; border: 0; border-radius: 0; overflow: hidden; cursor: zoom-in; background: #DCD8CC; ' + (alb === 'Toutes' ? 'grid-column: span ' + w + '; grid-row: span ' + h : ''),
+    }));
+    const c = lb === null ? list[0] : list[lb];
+    return {
+      albums: ALBS.map((label) => ({
+        label, on: label === alb ? 'true' : 'false',
+        pick: () => this.setState({ alb: label, lb: null }),
+        style: 'min-height: 44px; padding: 0 18px; border-radius: 0; font: inherit; font-size: 14px; cursor: pointer; ' + (label === alb ? 'background: #24452F; color: #FFFFFF; border: 1px solid #24452F; font-weight: 700' : 'background: #FFFFFF; color: #303630; border: 1px solid #DCD8CC'),
+      })),
+      photos,
+      count: list.length + (list.length > 1 ? ' photos' : ' photo'),
+      lb: lb !== null,
+      close: () => this.setState({ lb: null }),
+      prev: () => this.setState({ lb: ((lb || 0) - 1 + list.length) % list.length }),
+      next: () => this.setState({ lb: ((lb || 0) + 1) % list.length }),
+      cur: { src: c[1], alt: c[2], cap: c[2], meta: c[3], pos: ((lb || 0) + 1) + ' / ' + list.length },
+    };
+  }
+}
+</script>
+</body>
+</html>

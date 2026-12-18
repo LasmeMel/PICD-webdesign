@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PICD · Publications</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#303630;background:#FFFFFF;line-height:1.6}
+a{color:#24452F;text-decoration:none}a:hover{color:#496B4C}
+h1,h2,h3,h4{font-family:Manrope,system-ui,sans-serif;color:#24452F;margin:0;line-height:1.15;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+.w{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.ey{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#855630}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 22px;min-height:46px;border-radius:0;font-weight:600;font-size:15px;box-sizing:border-box;white-space:nowrap;border:0;cursor:pointer;font-family:inherit}
+.bo{background:#D5A64B;color:#24452F}.bo:hover{background:#E2BD6E;color:#24452F}
+.bv{background:#24452F;color:#fff}.bv:hover{background:#496B4C;color:#fff}
+.bi{border:1.5px solid rgba(255,255,255,.6);color:#fff;background:transparent}.bi:hover{background:rgba(255,255,255,.12);color:#fff}
+.bc{border:1.5px solid #24452F;color:#24452F;background:transparent}.bc:hover{background:#F2F4F1;color:#24452F}
+.lk{font-weight:600;display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.card{background:#fff;border:1px solid #DCD8CC;border-radius:0;box-sizing:border-box}
+.slot{background:#E6EAE4;color:#5C625C;font-size:13px;display:grid;place-items:center;text-align:center}
+/*anim*/
+@property --n{syntax:'<integer>';initial-value:0;inherits:false}
+.cnt{--n:var(--to);counter-reset:n var(--n);font-variant-numeric:tabular-nums}
+.cnt::after{content:counter(n)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@keyframes rv{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fd{from{opacity:0}to{opacity:1}}
+@keyframes zi{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+@keyframes cnt{from{--n:0}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08)}100%{transform:none;opacity:1}}
+@media (prefers-reduced-motion: no-preference){
+.b{transition:background-color .2s ease,color .2s ease,transform .15s ease,box-shadow .2s ease}
+.b:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 #D5A64B}.bo:hover{box-shadow:4px 4px 0 #24452F}
+.b:active{transform:none;box-shadow:none}
+.b svg,.lk svg{transition:transform .2s ease}
+.b:hover svg,.lk:hover svg,a:hover>.lk svg{transform:translateX(3px)}
+a.card,a[class~="card"]{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,border-color .2s ease}
+a.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(36,69,47,.12);border-color:#C9C4B5}
+a[style*="overflow: hidden"]>img,a.card>img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+a[style*="overflow: hidden"]:hover>img,a.card:hover>img{transform:scale(1.04)}
+[role="tab"],[aria-pressed]{transition:background-color .2s ease,color .2s ease,border-color .25s ease,box-shadow .2s ease}
+input,select,textarea{transition:border-color .2s ease,box-shadow .2s ease}
+h1{animation:rv .7s cubic-bezier(.2,.7,.2,1) both}
+h1+p{animation:rv .7s .12s cubic-bezier(.2,.7,.2,1) both}
+h1+p+div,h1+p+a{animation:rv .7s .24s cubic-bezier(.2,.7,.2,1) both}
+h1+p+div+div,h1+p+a+a{animation:rv .7s .36s cubic-bezier(.2,.7,.2,1) both}
+h1~nav,nav+h1~nav{animation:fd .5s both}
+.hero-img{animation:zi .9s .15s cubic-bezier(.2,.7,.2,1) both}
+.cnt{animation:cnt 1.6s .4s cubic-bezier(.2,.7,.2,1) both}
+.card{animation:rv .6s cubic-bezier(.2,.7,.2,1) both}
+:is(div,section)>.card:nth-child(2){animation-delay:.07s}
+:is(div,section)>.card:nth-child(3){animation-delay:.14s}
+:is(div,section)>.card:nth-child(4){animation-delay:.21s}
+:is(div,section)>.card:nth-child(5){animation-delay:.28s}
+:is(div,section)>.card:nth-child(n+6){animation-delay:.35s}
+[role="dialog"]{animation:fd .25s ease both}
+[role="dialog"] figure{animation:zi .35s cubic-bezier(.2,.7,.2,1) both}
+[role="tabpanel"]{animation:fd .35s ease both}
+[role="alert"]{animation:rv .4s cubic-bezier(.2,.7,.2,1) both}
+}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
+/*/anim*/
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid #D5A64B;outline-offset:2px}
+/*illus*/
+.hero-ill{position:absolute;top:50%;right:max(32px,calc((100% - 1200px) / 2 + 32px));transform:translateY(-50%);pointer-events:none;opacity:.95}
+.hero-ill svg{display:block}
+@keyframes ilf{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes ils{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes ilw{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes ilp{0%,100%{opacity:.5;transform:scale(.85)}50%{opacity:1;transform:scale(1.1)}}
+@keyframes ilr{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(1.8)}}
+@keyframes ild{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+@keyframes ilx{to{stroke-dashoffset:-48}}
+@keyframes ilfly{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(-10px,8px) rotate(-4deg)}}
+@media (prefers-reduced-motion: no-preference){
+.il-float{animation:ilf 6s ease-in-out infinite}
+.il-sway{transform-origin:110px 120px;animation:ils 5s ease-in-out infinite}
+.il-wave{animation:ilw 2.4s ease-in-out infinite}
+.il-pulse{transform-box:fill-box;transform-origin:center;animation:ilp 2.6s ease-in-out infinite}
+.il-ring{transform-box:fill-box;transform-origin:center;animation:ilr 2.6s ease-out infinite}
+.il-drop{animation:ild 3.2s ease-in-out infinite}
+.il-draw{animation:ilx 3s linear infinite}
+.il-fly{animation:ilfly 5s ease-in-out infinite}
+.il-d2{animation-delay:-1.2s}.il-d3{animation-delay:-2.4s}
+}
+@media (max-width: 900px){.hero-ill{display:none}}
+/*/illus*/
+/*resp*/
+img{max-width:100%}
+.burger{display:none}
+@media (max-width: 960px){
+.w{padding-left:20px!important;padding-right:20px!important}
+h1{font-size:clamp(32px,8.5vw,56px)!important;line-height:1.08!important}
+h2[style*="font-size: 3"],h2[style*="font-size: 4"],h2[style*="font-size: 5"],h2[style*="font-size: 6"]{font-size:clamp(26px,6.8vw,40px)!important}
+h3[style*="font-size: 3"],h3[style*="font-size: 4"]{font-size:24px!important}
+p[style*="font-size: 4"]{font-size:26px!important}
+section[style*="padding: 1"],section[style*="padding: 9"],section[style*="padding: 8"],section[style*="padding: 7"],section[style*="padding: 6"]{padding-top:56px!important;padding-bottom:56px!important}
+[style*="grid-template-columns"]:not([style*="auto-fit"]):not([style*="auto-fill"]):not(.keep){grid-template-columns:1fr!important}
+[style*="grid-row: span"],[style*="grid-column: span"]{grid-row:auto!important;grid-column:auto!important}
+[style*="grid-template-rows"]{grid-template-rows:none!important}
+[style*="gap: 80px"],[style*="gap: 64px"],[style*="gap: 56px"],[style*="gap: 48px"]{gap:28px!important}
+[style*="justify-content: space-between"]{flex-wrap:wrap}
+nav[aria-label="Navigation principale"]{display:none!important}
+.burger{display:grid!important;place-items:center;width:44px;height:44px;border:1px solid #DCD8CC;background:#FFFFFF;color:#24452F}
+.hide-m{display:none!important}
+}
+@media (max-width: 600px){
+div[style*="display: flex"]:not([role="tablist"]),span[style*="display: flex"]{flex-wrap:wrap}
+[style*="min-width: 3"],[style*="min-width: 4"]{min-width:0!important}
+}
+/*/resp*/
+</style>
+</helmet>
+
+<div style="width: 100%; background: #FFFFFF">
+<dc-import name="Header" active="Publications" hint-size="100%,124px"></dc-import>
+<section style="position: relative; overflow: hidden; border-radius: 0; background: linear-gradient(120deg, #1A3323 0%, #24452F 55%, #24452F 100%); color: #FFFFFF; padding: 56px 0 64px">
+<div aria-hidden="true" class="hero-ill"><svg width="340" height="230" viewBox="0 0 340 230" fill="none" stroke-linecap="round" stroke-linejoin="round"><g class="il-float il-d2"><rect x="120" y="44" width="110" height="140" stroke="rgba(255,255,255,.55)" stroke-width="2"/></g>
+<g class="il-float"><rect x="96" y="58" width="110" height="140" fill="#24452F" stroke="#E2BD6E" stroke-width="2.2"/><path d="M114 86h60M114 104h74M114 122h52M114 140h70" stroke="#8FB08F" stroke-width="2"/><rect x="114" y="160" width="36" height="20" stroke="#E2BD6E" stroke-width="1.6"/></g>
+<g class="il-drop"><path d="M268 70v58M248 110l20 20 20-20M244 150h48" stroke="#E2BD6E" stroke-width="2.4"/></g></svg></div>
+  <div class="w" style="display: flex; flex-direction: column; gap: 14px">
+    <nav aria-label="Fil d'Ariane" style="font-size: 14px; color: #C9C4B5; display: flex; gap: 8px; align-items: center"><a href="Main.dc.html" style="color: #C9C4B5">Accueil</a><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m9 6 6 6-6 6"/></svg><b style="color: #E2BD6E">Publications</b></nav>
+    <h1 style="color: #FFFFFF; font-size: 48px">Publications</h1>
+    <p style="font-size: 18px; color: #EEEBE2; max-width: 720px">Appels d'offres, documents officiels, rapports et études de la PICD, en libre consultation et téléchargement.</p>
+  </div>
+</section>
+
+<section style="padding: 40px 0 88px">
+  <div class="w" style="display: flex; flex-direction: column; gap: 28px">
+    <div role="tablist" aria-label="Rubriques" style="display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 1px solid #DCD8CC">
+      <sc-for list="{{ tabs }}" as="t" hint-placeholder-count="3">
+        <button role="tab" aria-selected="{{ t.on }}" onClick="{{ t.pick }}" style="{{ t.style }}">{{ t.label }}<span style="{{ t.badge }}">{{ t.n }}</span></button>
+      </sc-for>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+      <aside class="card" style="flex: 0 1 280px; padding: 24px; display: flex; flex-direction: column; gap: 22px">
+        <form role="search" style="display: flex; flex-direction: column; gap: 6px">
+          <label for="p-q" class="ey" style="color: #5C625C">Rechercher</label>
+          <div style="display: flex; align-items: center; gap: 8px; padding: 0 12px; border: 1px solid #DCD8CC; border-radius: 0; background: #FFFFFF">
+            <span style="color: #5C625C"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span>
+            <input id="p-q" placeholder="Mot-clé, thème…" style="flex: 1; min-width: 0; border: 0; font: inherit; min-height: 44px; outline: none; background: transparent">
+          </div>
+        </form>
+        <sc-if value="{{ isAo }}" hint-placeholder-val="{{ true }}">
+          <fieldset style="border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px">
+            <legend class="ey" style="color: #5C625C; margin-bottom: 8px">Statut</legend>
+            <sc-for list="{{ statuses }}" as="st" hint-placeholder-count="4">
+              <button type="button" aria-pressed="{{ st.on }}" onClick="{{ st.pick }}" style="{{ st.style }}"><span style="{{ st.dot }}"></span>{{ st.label }}</button>
+            </sc-for>
+          </fieldset>
+        </sc-if>
+        <div style="display: flex; flex-direction: column; gap: 6px"><label for="p-y" class="ey" style="color: #5C625C">Année</label><select id="p-y" style="min-height: 44px; padding: 0 12px; border-radius: 0; border: 1px solid #DCD8CC; font: inherit; background: #FFFFFF"><option>Toutes les années</option><option>2026</option><option>2025</option></select></div>
+        <p style="font-size: 13px; color: #5C625C; padding-top: 14px; border-top: 1px solid #DCD8CC">Les PDF existent aussi en version allégée pour les connexions lentes.</p>
+      </aside>
+
+      <div role="tabpanel" style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px">
+          <h2 style="font-size: 26px">{{ heading }}</h2>
+          <p style="font-size: 14px; color: #5C625C">{{ count }}</p>
+        </div>
+        <p style="color: #5C625C; max-width: 680px">{{ intro }}</p>
+
+        <sc-if value="{{ isAo }}" hint-placeholder-val="{{ true }}">
+          <sc-for list="{{ aos }}" as="a" hint-placeholder-count="3">
+            <article class="card" style="padding: 22px 24px; display: flex; flex-wrap: wrap; gap: 18px 24px; align-items: center">
+              <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+                <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center"><span style="{{ a.badge }}"><span style="{{ a.dot }}"></span>{{ a.status }}</span><span style="font-size: 13px; color: #5C625C">Réf. {{ a.ref }}</span></div>
+                <h3 style="font-size: 19px">{{ a.title }}</h3>
+                <dl style="margin: 0; display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: 14px; color: #4A504A">
+                  <div style="display: flex; gap: 6px"><dt style="color: #5C625C">Publié le</dt><dd style="margin: 0; font-weight: 600">{{ a.pub }}</dd></div>
+                  <div style="display: flex; gap: 6px"><dt style="color: #5C625C">Date limite</dt><dd style="{{ a.dlStyle }}">{{ a.deadline }}</dd></div>
+                </dl>
+              </div>
+              <div style="display: flex; flex-wrap: wrap; gap: 10px">
+                <a class="b bc" href="#" style="min-height: 44px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg> Termes de référence</a>
+                <sc-if value="{{ a.open }}" hint-placeholder-val="{{ true }}"><a class="b bv" href="Contact.dc.html" style="min-height: 44px">Soumissionner</a></sc-if>
+              </div>
+            </article>
+          </sc-for>
+          <sc-if value="{{ aoEmpty }}" hint-placeholder-val="{{ false }}">
+            <div style="padding: 32px; border: 1px dashed #C9C4B5; border-radius: 0; background: #FFFFFF; display: flex; flex-direction: column; gap: 6px; align-items: flex-start"><b style="color: #24452F">Aucun appel d'offres avec ce statut</b><p style="font-size: 14px; color: #5C625C">Revenez plus tard ou abonnez-vous à la lettre d'information pour être alerté·e des nouvelles publications.</p></div>
+          </sc-if>
+        </sc-if>
+
+        <sc-if value="{{ isDoc }}" hint-placeholder-val="{{ false }}">
+          <sc-for list="{{ docs }}" as="d" hint-placeholder-count="4">
+            <article class="card" style="padding: 20px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center">
+              <span style="flex: none; width: 56px; height: 68px; border-radius: 0; background: #FBE4E2; color: #B3261E; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: 11px; font-weight: 700"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h5"/></svg>PDF</span>
+              <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+                <div style="display: flex; gap: 6px; flex-wrap: wrap"><span style="padding: 3px 10px; border-radius: 0; background: #E6ECE4; color: #24452F; font-size: 12px; font-weight: 600">{{ d.type }}</span><span style="padding: 3px 10px; border-radius: 0; background: #F2F4F1; color: #855630; font-size: 12px; font-weight: 600">{{ d.theme }}</span></div>
+                <h3 style="font-size: 18px"><a href="{{ d.href }}" style="color: #24452F">{{ d.title }}</a></h3>
+                <span style="font-size: 13px; color: #5C625C">{{ d.meta }}</span>
+              </div>
+              <a class="b bc" href="{{ d.href }}" style="min-height: 44px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg> Télécharger</a>
+            </article>
+          </sc-for>
+        </sc-if>
+      </div>
+    </div>
+  </div>
+</section>
+<dc-import name="Footer" hint-size="100%,470px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const st = this.state || {};
+    const tab = st.tab || 'ao';
+    const flt = st.flt || 'Tous';
+    const S = {
+      'Ouvert': ['#E6ECE4', '#24452F', '#2E7D4F'],
+      'Clôturé': ['#F2F4F1', '#855630', '#D5A64B'],
+      'Archivé': ['#F2F4F1', '#4A504A', '#9A9C92'],
+    };
+    const AO = [
+      ['Ouvert', '[AO-2026-03]', '[Intitulé de l’appel d’offres en cours]', '[JJ mois 2026]', '[JJ mois 2026, 17 h]'],
+      ['Clôturé', '[AO-2026-02]', 'Conception et réalisation du site web de la PICD', '[JJ mois 2026]', '[JJ mois 2026]'],
+      ['Archivé', '[AO-2025-04]', '[Intitulé d’un appel d’offres passé]', '[JJ mois 2025]', '[JJ mois 2025]'],
+    ];
+    const DOCS = {
+      off: [
+        ['Communiqué', 'Prix et revenus', 'Communication de la PICD sur le prix d’achat bord champ, campagne intermédiaire 2025-2026', '5 mars 2026 · PDF · [taille]', 'ArticlePrix.dc.html'],
+        ['Déclaration', 'Campagne 2025-2026', 'Alerte de la PICD sur les dysfonctionnements de la campagne cacao 2025-2026', '16 décembre 2025 · PDF · [taille]', 'ArticleAlerte.dc.html'],
+        ['Document institutionnel', 'Gouvernance', '[Statuts et règlement intérieur de la PICD]', '[date] · PDF · document à fournir', '#'],
+        ['Document institutionnel', 'Gouvernance', '[Plan stratégique de la PICD]', '[date] · PDF · document à fournir', '#'],
+      ],
+      rap: [
+        ['Rapport', 'Prix et revenus', 'Rapport d’étude sur les coûts de production du cacao en Côte d’Ivoire', '21 juillet 2026 · INADES-Formation CI · PDF · [taille]', 'Document.dc.html'],
+        ['Étude', 'Coopératives', 'Étude comparative du mouvement coopératif dans le cacao en Côte d’Ivoire et au Ghana (GIZ)', '25 novembre 2025 · PDF · [taille]', 'ArticleGiz.dc.html'],
+      ],
+    };
+    const TABS = [['ao', 'Appels d’offres', AO.length], ['off', 'Documents officiels', DOCS.off.length], ['rap', 'Rapports et études', DOCS.rap.length]];
+    const tabBase = 'display: inline-flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 18px; border: 0; background: transparent; font: inherit; font-size: 16px; cursor: pointer; margin-bottom: -1px; ';
+    const tabs = TABS.map(([k, label, n]) => ({
+      label, n, on: k === tab ? 'true' : 'false',
+      pick: () => this.setState({ tab: k }),
+      style: tabBase + (k === tab ? 'font-weight: 700; color: #24452F; border-bottom: 3px solid #24452F' : 'font-weight: 500; color: #4A504A; border-bottom: 3px solid transparent'),
+      badge: 'padding: 1px 8px; border-radius: 0; font-size: 12px; font-weight: 700; ' + (k === tab ? 'background: #24452F; color: #FFFFFF' : 'background: #F2F4F1; color: #4A504A'),
+    }));
+    const statuses = ['Tous', 'Ouvert', 'Clôturé', 'Archivé'].map((label) => ({
+      label, on: label === flt ? 'true' : 'false',
+      pick: () => this.setState({ flt: label }),
+      style: 'display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 12px; border-radius: 0; font: inherit; font-size: 14px; cursor: pointer; text-align: left; ' + (label === flt ? 'background: #E6ECE4; border: 1px solid #24452F; color: #24452F; font-weight: 700' : 'background: #FFFFFF; border: 1px solid #DCD8CC; color: #303630'),
+      dot: 'width: 10px; height: 10px; border-radius: 0; background: ' + (S[label] ? S[label][2] : '#24452F'),
+    }));
+    const aos = AO.filter((a) => flt === 'Tous' || a[0] === flt).map(([status, ref, title, pub, deadline]) => ({
+      status, ref, title, pub, deadline, open: status === 'Ouvert',
+      badge: 'display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 0; font-size: 12px; font-weight: 700; background: ' + S[status][0] + '; color: ' + S[status][1],
+      dot: 'width: 8px; height: 8px; border-radius: 0; background: ' + S[status][2],
+      dlStyle: 'margin: 0; font-weight: 700; color: ' + (status === 'Ouvert' ? '#B3261E' : '#4A504A'),
+    }));
+    const INTRO = {
+      ao: 'Les consultations lancées par la PICD et ses partenaires. Les termes de référence sont téléchargeables ; les offres sont reçues jusqu’à la date limite indiquée.',
+      off: 'Communiqués, déclarations et documents institutionnels de la plateforme.',
+      rap: 'Études et rapports produits par la PICD et ses membres pour éclairer les décisions sur la filière.',
+    };
+    const docs = tab === 'ao' ? [] : DOCS[tab].map(([type, theme, title, meta, href]) => ({ type, theme, title, meta, href }));
+    const n = tab === 'ao' ? aos.length : docs.length;
+    return {
+      tabs, statuses, aos, docs,
+      isAo: tab === 'ao', isDoc: tab !== 'ao', aoEmpty: tab === 'ao' && aos.length === 0,
+      heading: TABS.find((t) => t[0] === tab)[1],
+      intro: INTRO[tab],
+      count: n + (n > 1 ? ' éléments' : ' élément'),
+    };
+  }
+}
+</script>
+</body>
+</html>

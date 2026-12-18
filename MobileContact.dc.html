@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PICD · Contact mobile, erreurs</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#303630;background:#FFFFFF;line-height:1.6}
+a{color:#24452F;text-decoration:none}a:hover{color:#496B4C}
+h1,h2,h3,h4{font-family:Manrope,system-ui,sans-serif;color:#24452F;margin:0;line-height:1.15;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+.w{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.ey{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#855630}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 22px;min-height:46px;border-radius:0;font-weight:600;font-size:15px;box-sizing:border-box;white-space:nowrap;border:0;cursor:pointer;font-family:inherit}
+.bo{background:#D5A64B;color:#24452F}.bo:hover{background:#E2BD6E;color:#24452F}
+.bv{background:#24452F;color:#fff}.bv:hover{background:#496B4C;color:#fff}
+.bi{border:1.5px solid rgba(255,255,255,.6);color:#fff;background:transparent}.bi:hover{background:rgba(255,255,255,.12);color:#fff}
+.bc{border:1.5px solid #24452F;color:#24452F;background:transparent}.bc:hover{background:#F2F4F1;color:#24452F}
+.lk{font-weight:600;display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.card{background:#fff;border:1px solid #DCD8CC;border-radius:0;box-sizing:border-box}
+.slot{background:#E6EAE4;color:#5C625C;font-size:13px;display:grid;place-items:center;text-align:center}
+/*anim*/
+@property --n{syntax:'<integer>';initial-value:0;inherits:false}
+.cnt{--n:var(--to);counter-reset:n var(--n);font-variant-numeric:tabular-nums}
+.cnt::after{content:counter(n)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@keyframes rv{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fd{from{opacity:0}to{opacity:1}}
+@keyframes zi{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+@keyframes cnt{from{--n:0}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08)}100%{transform:none;opacity:1}}
+@media (prefers-reduced-motion: no-preference){
+.b{transition:background-color .2s ease,color .2s ease,transform .15s ease,box-shadow .2s ease}
+.b:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 #D5A64B}.bo:hover{box-shadow:4px 4px 0 #24452F}
+.b:active{transform:none;box-shadow:none}
+.b svg,.lk svg{transition:transform .2s ease}
+.b:hover svg,.lk:hover svg,a:hover>.lk svg{transform:translateX(3px)}
+a.card,a[class~="card"]{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,border-color .2s ease}
+a.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(36,69,47,.12);border-color:#C9C4B5}
+a[style*="overflow: hidden"]>img,a.card>img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+a[style*="overflow: hidden"]:hover>img,a.card:hover>img{transform:scale(1.04)}
+[role="tab"],[aria-pressed]{transition:background-color .2s ease,color .2s ease,border-color .25s ease,box-shadow .2s ease}
+input,select,textarea{transition:border-color .2s ease,box-shadow .2s ease}
+h1{animation:rv .7s cubic-bezier(.2,.7,.2,1) both}
+h1+p{animation:rv .7s .12s cubic-bezier(.2,.7,.2,1) both}
+h1+p+div,h1+p+a{animation:rv .7s .24s cubic-bezier(.2,.7,.2,1) both}
+h1+p+div+div,h1+p+a+a{animation:rv .7s .36s cubic-bezier(.2,.7,.2,1) both}
+h1~nav,nav+h1~nav{animation:fd .5s both}
+.hero-img{animation:zi .9s .15s cubic-bezier(.2,.7,.2,1) both}
+.cnt{animation:cnt 1.6s .4s cubic-bezier(.2,.7,.2,1) both}
+.card{animation:rv .6s cubic-bezier(.2,.7,.2,1) both}
+:is(div,section)>.card:nth-child(2){animation-delay:.07s}
+:is(div,section)>.card:nth-child(3){animation-delay:.14s}
+:is(div,section)>.card:nth-child(4){animation-delay:.21s}
+:is(div,section)>.card:nth-child(5){animation-delay:.28s}
+:is(div,section)>.card:nth-child(n+6){animation-delay:.35s}
+[role="dialog"]{animation:fd .25s ease both}
+[role="dialog"] figure{animation:zi .35s cubic-bezier(.2,.7,.2,1) both}
+[role="tabpanel"]{animation:fd .35s ease both}
+[role="alert"]{animation:rv .4s cubic-bezier(.2,.7,.2,1) both}
+}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
+/*/anim*/
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid #D5A64B;outline-offset:2px}
+</style>
+</helmet>
+
+<div style="width: 390px; background: #FFFFFF; overflow: hidden; position: relative">
+  <div style="background: #24452F; color: #EEEBE2; font-size: 12px; height: 36px; padding: 0 20px; display: flex; align-items: center; justify-content: space-between">
+    <span style="display: inline-flex; gap: 6px; align-items: center"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg> (225) 27 22 50 40 72</span>
+    <span style="display: inline-flex; border: 1px solid rgba(255,255,255,.25); border-radius: 0; overflow: hidden; font-weight: 600"><span style="background: #D5A64B; color: #24452F; padding: 1px 7px">FR</span><span style="padding: 1px 7px">EN</span></span>
+  </div>
+  <header style="background: #FFFFFF; border-bottom: 1px solid #DCD8CC; height: 68px; padding: 0 20px; display: flex; align-items: center; justify-content: space-between">
+    <a href="Mobile.dc.html" style="display: flex; align-items: center"><img src="assets/d8c75a353527f2d1f2b8fcd29bb34904.png" alt="Plateforme Ivoirienne pour le Cacao Durable (PICD)" style="height: 46px; width: auto; display: block"></a>
+    <div style="display: flex; gap: 8px">
+      <button aria-label="Rechercher" style="width: 44px; height: 44px; border-radius: 0; border: 1px solid #DCD8CC; background: #FFFFFF; color: #24452F; display: grid; place-items: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+      <button aria-label="Ouvrir le menu" aria-expanded="false" style="width: 44px; height: 44px; border-radius: 0; border: 1px solid #DCD8CC; background: #FFFFFF; color: #24452F; display: grid; place-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </header>
+  <section style="background: linear-gradient(150deg, #1A3323 0%, #24452F 60%); color: #FFFFFF; padding: 28px 24px 32px; display: flex; flex-direction: column; gap: 10px">
+    <nav aria-label="Fil d'Ariane" style="font-size: 13px; color: #C9C4B5; display: flex; gap: 6px; align-items: center"><a href="Mobile.dc.html" style="color: #C9C4B5">Accueil</a><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m9 6 6 6-6 6"/></svg><b style="color: #E2BD6E">Contact</b></nav>
+    <h1 style="color: #FFFFFF; font-size: 32px">Nous contacter</h1>
+    <p style="color: #EEEBE2; font-size: 15px">Une question, une collaboration, une demande d'adhésion ?</p>
+  </section>
+  <section style="padding: 24px 16px 40px">
+    <form novalidate class="card" style="padding: 20px; display: flex; flex-direction: column; gap: 16px">
+      <p role="alert" style="display: flex; gap: 10px; padding: 14px; border-radius: 0; background: #FBE4E2; color: #7A1A14; border-left: 4px solid #B3261E; font-size: 14px"><b>!</b><span><b>Le message n'a pas pu être envoyé.</b> Corrigez les 2 champs signalés ci-dessous.</span></p>
+      <div style="display: flex; flex-direction: column; gap: 6px"><label for="mc-n" style="font-weight: 600; font-size: 14px">Nom et prénom *</label><input id="mc-n" value="Aya Kouassi" style="width: 100%; min-height: 48px; padding: 0 14px; border-radius: 0; font: inherit; box-sizing: border-box; background: #FFFFFF; border: 1px solid #C9C4B5"></div>
+      <div style="display: flex; flex-direction: column; gap: 6px"><label for="mc-e" style="font-weight: 600; font-size: 14px">Adresse e-mail *</label><input id="mc-e" value="aya@" aria-invalid="true" aria-describedby="mc-e-err" style="width: 100%; min-height: 48px; padding: 0 14px; border-radius: 0; font: inherit; box-sizing: border-box; background: #FFFFFF; border: 2px solid #B3261E"><span id="mc-e-err" style="font-size: 13px; color: #B3261E; font-weight: 600">⚠ Saisissez une adresse complète, par exemple nom@exemple.ci</span></div>
+      <div style="display: flex; flex-direction: column; gap: 6px"><label for="mc-o" style="font-weight: 600; font-size: 14px">Objet *</label><select id="mc-o" style="width: 100%; min-height: 48px; padding: 0 14px; border-radius: 0; font: inherit; box-sizing: border-box; background: #FFFFFF; border: 1px solid #C9C4B5"><option>Demande d'adhésion</option></select></div>
+      <div style="display: flex; flex-direction: column; gap: 6px"><label for="mc-m" style="font-weight: 600; font-size: 14px">Votre message *</label><textarea id="mc-m" aria-invalid="true" aria-describedby="mc-m-err" placeholder="Écrivez votre message…" style="width: 100%; min-height: 120px; padding: 12px 14px; border-radius: 0; border: 2px solid #B3261E; font: inherit; box-sizing: border-box"></textarea><span id="mc-m-err" style="font-size: 13px; color: #B3261E; font-weight: 600">⚠ Le message est obligatoire (20 caractères minimum).</span></div>
+      <label style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px"><input type="checkbox" checked style="width: 20px; height: 20px; accent-color: #24452F; flex: none; margin-top: 2px">J'accepte que mes données soient utilisées pour traiter ma demande.</label>
+      <div aria-hidden="true" style="font-size: 12px; color: #5C625C; padding: 10px 12px; border-radius: 0; background: #FFFFFF">Protection anti-spam invisible (champ piège et contrôle de délai), sans CAPTCHA à résoudre.</div>
+      <button class="b bv" type="submit" style="width: 100%">Envoyer le message <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </section>
+  <footer style="background: #172C1F; color: #C9C4B5; font-size: 14px; padding: 40px 24px 24px; display: flex; flex-direction: column; gap: 22px">
+    <img src="assets/4d283a34a4343006623fbd88a6812bae.png" alt="PICD" style="height: 56px; width: auto; align-self: flex-start">
+    <p>Plateforme de concertation de la société civile et des organisations de producteurs pour un cacao durable.</p>
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 16px"><a href="LaPICD.dc.html" style="color: #C9C4B5; min-height: 32px; display: flex; align-items: center">Qui sommes-nous ?</a><a href="NosActions.dc.html" style="color: #C9C4B5; min-height: 32px; display: flex; align-items: center">Nos actions</a><a href="Ressources.dc.html" style="color: #C9C4B5; min-height: 32px; display: flex; align-items: center">Publications</a><a href="Actualites.dc.html" style="color: #C9C4B5; min-height: 32px; display: flex; align-items: center">Actualités</a><a href="Medias.dc.html" style="color: #C9C4B5; min-height: 32px; display: flex; align-items: center">Médias</a><a href="Contact.dc.html" style="color: #C9C4B5; min-height: 32px; display: flex; align-items: center">Contact</a></div>
+    <div style="display: flex; gap: 12px; align-items: center; padding: 14px; border-radius: 0; background: #21392A; font-size: 12px"><span style="flex: none; width: 34px; height: 24px; background: #003399; border-radius: 0"></span><span>Réalisé avec le soutien financier de l'Union européenne.</span></div>
+    <span style="font-size: 12px; color: #9A9C92">© 2026 PICD · <a href="#" style="color: #9A9C92">Mentions légales</a> · <a href="#" style="color: #9A9C92">Confidentialité</a> · <a href="#" style="color: #9A9C92">Accessibilité</a></span>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1700}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PICD · Animations et micro-interactions</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#303630;background:#FFFFFF;line-height:1.6}
+a{color:#24452F;text-decoration:none}a:hover{color:#496B4C}
+h1,h2,h3,h4{font-family:Manrope,system-ui,sans-serif;color:#24452F;margin:0;line-height:1.15;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+.w{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.ey{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#855630}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 22px;min-height:46px;border-radius:0;font-weight:600;font-size:15px;box-sizing:border-box;white-space:nowrap;border:0;cursor:pointer;font-family:inherit}
+.bo{background:#D5A64B;color:#24452F}.bo:hover{background:#E2BD6E;color:#24452F}
+.bv{background:#24452F;color:#fff}.bv:hover{background:#496B4C;color:#fff}
+.bi{border:1.5px solid rgba(255,255,255,.6);color:#fff;background:transparent}.bi:hover{background:rgba(255,255,255,.12);color:#fff}
+.bc{border:1.5px solid #24452F;color:#24452F;background:transparent}.bc:hover{background:#F2F4F1;color:#24452F}
+.lk{font-weight:600;display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.card{background:#fff;border:1px solid #DCD8CC;border-radius:0;box-sizing:border-box}
+.slot{background:#E6EAE4;color:#5C625C;font-size:13px;display:grid;place-items:center;text-align:center}
+/*anim*/
+@property --n{syntax:'<integer>';initial-value:0;inherits:false}
+.cnt{--n:var(--to);counter-reset:n var(--n);font-variant-numeric:tabular-nums}
+.cnt::after{content:counter(n)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@keyframes rv{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fd{from{opacity:0}to{opacity:1}}
+@keyframes zi{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+@keyframes cnt{from{--n:0}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08)}100%{transform:none;opacity:1}}
+@media (prefers-reduced-motion: no-preference){
+.b{transition:background-color .2s ease,color .2s ease,transform .15s ease,box-shadow .2s ease}
+.b:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 #D5A64B}.bo:hover{box-shadow:4px 4px 0 #24452F}
+.b:active{transform:none;box-shadow:none}
+.b svg,.lk svg{transition:transform .2s ease}
+.b:hover svg,.lk:hover svg,a:hover>.lk svg{transform:translateX(3px)}
+a.card,a[class~="card"]{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,border-color .2s ease}
+a.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(36,69,47,.12);border-color:#C9C4B5}
+a[style*="overflow: hidden"]>img,a.card>img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+a[style*="overflow: hidden"]:hover>img,a.card:hover>img{transform:scale(1.04)}
+[role="tab"],[aria-pressed]{transition:background-color .2s ease,color .2s ease,border-color .25s ease,box-shadow .2s ease}
+input,select,textarea{transition:border-color .2s ease,box-shadow .2s ease}
+h1{animation:rv .7s cubic-bezier(.2,.7,.2,1) both}
+h1+p{animation:rv .7s .12s cubic-bezier(.2,.7,.2,1) both}
+h1+p+div,h1+p+a{animation:rv .7s .24s cubic-bezier(.2,.7,.2,1) both}
+h1+p+div+div,h1+p+a+a{animation:rv .7s .36s cubic-bezier(.2,.7,.2,1) both}
+h1~nav,nav+h1~nav{animation:fd .5s both}
+.hero-img{animation:zi .9s .15s cubic-bezier(.2,.7,.2,1) both}
+.cnt{animation:cnt 1.6s .4s cubic-bezier(.2,.7,.2,1) both}
+.card{animation:rv .6s cubic-bezier(.2,.7,.2,1) both}
+:is(div,section)>.card:nth-child(2){animation-delay:.07s}
+:is(div,section)>.card:nth-child(3){animation-delay:.14s}
+:is(div,section)>.card:nth-child(4){animation-delay:.21s}
+:is(div,section)>.card:nth-child(5){animation-delay:.28s}
+:is(div,section)>.card:nth-child(n+6){animation-delay:.35s}
+[role="dialog"]{animation:fd .25s ease both}
+[role="dialog"] figure{animation:zi .35s cubic-bezier(.2,.7,.2,1) both}
+[role="tabpanel"]{animation:fd .35s ease both}
+[role="alert"]{animation:rv .4s cubic-bezier(.2,.7,.2,1) both}
+}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
+/*/anim*/
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid #D5A64B;outline-offset:2px}
+/*resp*/
+img{max-width:100%}
+.burger{display:none}
+@media (max-width: 960px){
+.w{padding-left:20px!important;padding-right:20px!important}
+h1{font-size:clamp(32px,8.5vw,56px)!important;line-height:1.08!important}
+h2[style*="font-size: 3"],h2[style*="font-size: 4"],h2[style*="font-size: 5"],h2[style*="font-size: 6"]{font-size:clamp(26px,6.8vw,40px)!important}
+h3[style*="font-size: 3"],h3[style*="font-size: 4"]{font-size:24px!important}
+p[style*="font-size: 4"]{font-size:26px!important}
+section[style*="padding: 1"],section[style*="padding: 9"],section[style*="padding: 8"],section[style*="padding: 7"],section[style*="padding: 6"]{padding-top:56px!important;padding-bottom:56px!important}
+[style*="grid-template-columns"]:not([style*="auto-fit"]):not([style*="auto-fill"]):not(.keep){grid-template-columns:1fr!important}
+[style*="grid-row: span"],[style*="grid-column: span"]{grid-row:auto!important;grid-column:auto!important}
+[style*="grid-template-rows"]{grid-template-rows:none!important}
+[style*="gap: 80px"],[style*="gap: 64px"],[style*="gap: 56px"],[style*="gap: 48px"]{gap:28px!important}
+[style*="justify-content: space-between"]{flex-wrap:wrap}
+nav[aria-label="Navigation principale"]{display:none!important}
+.burger{display:grid!important;place-items:center;width:44px;height:44px;border:1px solid #DCD8CC;background:#FFFFFF;color:#24452F}
+.hide-m{display:none!important}
+}
+@media (max-width: 600px){
+div[style*="display: flex"]:not([role="tablist"]),span[style*="display: flex"]{flex-wrap:wrap}
+[style*="min-width: 3"],[style*="min-width: 4"]{min-width:0!important}
+}
+/*/resp*/
+</style>
+<style>
+@keyframes shimmer{from{background-position:-400px 0}to{background-position:400px 0}}
+@keyframes toastIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sk{background:linear-gradient(90deg,#F2F4F1 0,#FFFFFF 40%,#F2F4F1 80%);background-size:800px 100%;border-radius:0}
+@media (prefers-reduced-motion: no-preference){
+.sk{animation:shimmer 1.4s linear infinite}
+.spin{animation:spin .8s linear infinite}
+.toast{animation:toastIn .35s cubic-bezier(.2,.7,.2,1) both}
+.ind{transition:left .35s cubic-bezier(.2,.7,.2,1),width .35s cubic-bezier(.2,.7,.2,1)}
+.acc{transition:grid-template-rows .35s cubic-bezier(.2,.7,.2,1)}
+.chev{transition:transform .3s ease}
+.okpop{animation:pop .45s cubic-bezier(.2,.7,.2,1) both}
+}
+</style>
+</helmet>
+
+<div style="width: 100%; background: #FFFFFF; padding: 72px 0 96px">
+<div class="w" style="display: flex; flex-direction: column; gap: 48px">
+  <header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
+    <div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+      <span class="ey">Design system · animations</span>
+      <h1 style="font-size: 52px">Des animations qui aident, jamais qui gênent</h1>
+      <p style="font-size: 18px; color: #5C625C">Chaque mouvement a un rôle : confirmer une action, montrer un changement d'état, guider le regard. Courtes (150 à 700 ms), discrètes, et désactivées automatiquement quand l'utilisateur a choisi de réduire les animations.</p>
+    </div>
+    <button class="b bv" type="button" onClick="{{ replay }}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Rejouer les animations</button>
+  </header>
+
+  <sc-if value="{{ even }}" hint-placeholder-val="{{ true }}">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px">
+      <section class="card" style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
+        <span class="ey">1 · Compteurs</span>
+        <div style="display: flex; gap: 36px; align-items: flex-end">
+          <div><b style="font-family: Manrope, system-ui, sans-serif; font-size: 64px; color: #24452F; line-height: 1"><span class="cnt" style="--to: 25" aria-hidden="true"></span><span class="sr">25</span></b><p style="font-size: 14px; color: #5C625C">organisations de la société civile</p></div>
+          <div><b style="font-family: Manrope, system-ui, sans-serif; font-size: 64px; color: #24452F; line-height: 1"><span class="cnt" style="--to: 93" aria-hidden="true"></span><span class="sr">93</span></b><p style="font-size: 14px; color: #5C625C">organisations de producteurs</p></div>
+        </div>
+        <p style="font-size: 14px; color: #4A504A">Les chiffres clés montent de 0 à leur valeur en 1,6 s pour attirer l'œil. Le lecteur d'écran lit directement la valeur finale.</p>
+      </section>
+      <section class="card" style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
+        <span class="ey">2 · Apparition en cascade</span>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px">
+          <div class="card" style="height: 84px; background: #E6ECE4; border-color: #D2DDD1"></div>
+          <div class="card" style="height: 84px; background: #F2F4F1; border-color: #EBD8A6"></div>
+          <div class="card" style="height: 84px; background: #E3ECF3; border-color: #CFDDE8"></div>
+        </div>
+        <p style="font-size: 14px; color: #4A504A">Titres, textes et cartes apparaissent en glissant de 18 px, avec 70 ms de décalage entre chaque carte. Cela donne l'ordre de lecture sans ralentir l'accès au contenu.</p>
+      </section>
+    </div>
+  </sc-if>
+  <sc-if value="{{ odd }}" hint-placeholder-val="{{ false }}">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px">
+      <section class="card" style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
+        <span class="ey">1 · Compteurs</span>
+        <div style="display: flex; gap: 36px; align-items: flex-end">
+          <div><b style="font-family: Manrope, system-ui, sans-serif; font-size: 64px; color: #24452F; line-height: 1"><span class="cnt" style="--to: 25" aria-hidden="true"></span><span class="sr">25</span></b><p style="font-size: 14px; color: #5C625C">organisations de la société civile</p></div>
+          <div><b style="font-family: Manrope, system-ui, sans-serif; font-size: 64px; color: #24452F; line-height: 1"><span class="cnt" style="--to: 93" aria-hidden="true"></span><span class="sr">93</span></b><p style="font-size: 14px; color: #5C625C">organisations de producteurs</p></div>
+        </div>
+        <p style="font-size: 14px; color: #4A504A">Les chiffres clés montent de 0 à leur valeur en 1,6 s pour attirer l'œil. Le lecteur d'écran lit directement la valeur finale.</p>
+      </section>
+      <section class="card" style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
+        <span class="ey">2 · Apparition en cascade</span>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px">
+          <div class="card" style="height: 84px; background: #E6ECE4; border-color: #D2DDD1"></div>
+          <div class="card" style="height: 84px; background: #F2F4F1; border-color: #EBD8A6"></div>
+          <div class="card" style="height: 84px; background: #E3ECF3; border-color: #CFDDE8"></div>
+        </div>
+        <p style="font-size: 14px; color: #4A504A">Titres, textes et cartes apparaissent en glissant de 18 px, avec 70 ms de décalage entre chaque carte. Cela donne l'ordre de lecture sans ralentir l'accès au contenu.</p>
+      </section>
+    </div>
+  </sc-if>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px">
+    <section class="card" style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
+      <span class="ey">3 · Survol des cartes et boutons</span>
+      <a href="#" class="card" style="overflow: hidden; display: flex; color: #303630; animation: none">
+        <img src="assets/2f97b5d37ea8b5ba5c5f2e86c2bd5679.jpg" alt="Cabosses de cacao mûres" style="width: 140px; height: 110px; object-fit: cover; display: block; flex: none">
+        <span style="padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; justify-content: center"><span class="ey">Communiqué</span><b style="font-family: Manrope, system-ui, sans-serif; color: #24452F">Survolez cette carte</b><span class="lk" style="min-height: 0; font-size: 14px; color: #24452F">Lire <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+      </a>
+      <div style="display: flex; flex-wrap: wrap; gap: 10px"><a class="b bv" href="#">Bouton principal <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="b bo" href="#">Accent</a></div>
+      <p style="font-size: 14px; color: #4A504A">La carte se soulève de 4 px avec une ombre, la photo zoome légèrement et la flèche avance : l'utilisateur sait que tout le bloc est cliquable. Au clic, le bouton s'enfonce.</p>
+    </section>
+
+    <section class="card" style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
+      <span class="ey">4 · Envoi d'un formulaire</span>
+      <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap">
+        <input aria-label="Adresse e-mail" value="aya@exemple.ci" style="flex: 1 1 200px; min-height: 48px; padding: 0 16px; border-radius: 0; border: 1px solid #C9C4B5; font: inherit">
+        <button class="b bv" type="button" onClick="{{ send }}" aria-busy="{{ busy }}" style="{{ sendStyle }}">
+          <sc-if value="{{ isIdle }}" hint-placeholder-val="{{ true }}">Je m'abonne</sc-if>
+          <sc-if value="{{ isLoad }}" hint-placeholder-val="{{ false }}"><span class="spin" style="width: 16px; height: 16px; border-radius: 0; border: 2.5px solid rgba(255,255,255,.35); border-top-color: #FFFFFF; display: inline-block"></span>Envoi…</sc-if>
+          <sc-if value="{{ isOk }}" hint-placeholder-val="{{ false }}"><span class="okpop" style="display: inline-flex"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m5 12 5 5 9-10"/></svg></span>Inscrit·e</sc-if>
+        </button>
+      </div>
+      <p style="font-size: 14px; color: #4A504A">Cliquez : le bouton passe en chargement, puis confirme le succès avec une coche qui apparaît. L'utilisateur n'a jamais de doute sur ce qui se passe, même avec une connexion lente.</p>
+    </section>
+
+    <section class="card" style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
+      <span class="ey">5 · Onglets</span>
+      <div role="tablist" aria-label="Exemple d'onglets" style="position: relative; display: flex; border-bottom: 1px solid #DCD8CC">
+        <sc-for list="{{ tabs }}" as="t" hint-placeholder-count="3">
+          <button role="tab" aria-selected="{{ t.on }}" onClick="{{ t.pick }}" style="{{ t.style }}">{{ t.label }}</button>
+        </sc-for>
+        <span class="ind" aria-hidden="true" style="{{ indStyle }}"></span>
+      </div>
+      <p style="font-size: 14px; color: #4A504A">Le soulignement glisse vers l'onglet choisi et le contenu apparaît en fondu : on voit d'où l'on vient et où l'on va.</p>
+    </section>
+
+    <section class="card" style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
+      <span class="ey">6 · Accordéon (mobile)</span>
+      <div style="border: 1px solid #DCD8CC; border-radius: 0; overflow: hidden">
+        <button type="button" aria-expanded="{{ accOn }}" onClick="{{ toggleAcc }}" style="width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 56px; padding: 0 18px; border: 0; background: #FFFFFF; font: inherit; font-weight: 700; color: #24452F; cursor: pointer">Plaidoyer<span class="chev" style="{{ chevStyle }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m6 9 6 6 6-6"/></svg></span></button>
+        <div class="acc" style="{{ accStyle }}"><div style="overflow: hidden"><p style="padding: 0 18px 18px; font-size: 14px; color: #4A504A">Porter auprès des décideurs des propositions pour défendre les droits des producteurs de cacao.</p></div></div>
+      </div>
+      <p style="font-size: 14px; color: #4A504A">Le panneau se déplie en douceur et la flèche pivote. Le contenu pousse la suite de la page au lieu d'apparaître brutalement.</p>
+    </section>
+
+    <section class="card" style="position: relative; padding: 28px; display: flex; flex-direction: column; gap: 14px; overflow: hidden">
+      <span class="ey">7 · Message de confirmation</span>
+      <button class="b bc" type="button" onClick="{{ showToast }}" style="align-self: flex-start">Télécharger le rapport <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></button>
+      <p style="font-size: 14px; color: #4A504A">Un message apparaît en bas pendant 4 secondes pour confirmer l'action, sans bloquer la page. Il est annoncé aux lecteurs d'écran.</p>
+      <div style="min-height: 64px">
+        <sc-if value="{{ toast }}" hint-placeholder-val="{{ false }}">
+          <p role="status" class="toast" style="display: flex; gap: 10px; align-items: center; padding: 14px 16px; border-radius: 0; background: #24452F; color: #FFFFFF; font-size: 14px; box-shadow: 0 12px 28px rgba(0,0,0,.2)"><span style="color: #E2BD6E"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m5 12 5 5 9-10"/></svg></span>Téléchargement lancé : rapport sur les coûts de production (PDF).</p>
+        </sc-if>
+      </div>
+    </section>
+
+    <section class="card" style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
+      <span class="ey">8 · Chargement des contenus</span>
+      <div style="display: flex; gap: 14px; align-items: center"><div class="sk" style="width: 96px; height: 72px; flex: none"></div><div style="flex: 1; display: flex; flex-direction: column; gap: 8px"><div class="sk" style="height: 12px; width: 40%"></div><div class="sk" style="height: 16px; width: 90%"></div><div class="sk" style="height: 12px; width: 60%"></div></div></div>
+      <p style="font-size: 14px; color: #4A504A">Sur une connexion lente, des blocs gris animés montrent la forme des contenus attendus : la page paraît plus rapide et ne saute pas à l'arrivée des images.</p>
+    </section>
+  </div>
+
+  <section style="display: flex; flex-direction: column; gap: 16px">
+    <h2 style="font-size: 32px; padding-bottom: 12px; border-bottom: 1px solid #DCD8CC">Règles d'animation</h2>
+    <div class="card" style="overflow: hidden; animation: none">
+      <table style="width: 100%; border-collapse: collapse; font-size: 15px">
+        <thead><tr style="background: #F2F4F1; text-align: left"><th style="padding: 12px 18px">Usage</th><th style="padding: 12px 18px">Durée</th><th style="padding: 12px 18px">Courbe</th><th style="padding: 12px 18px">Rôle</th></tr></thead>
+        <tbody>
+          <tr style="border-top: 1px solid #DCD8CC"><td style="padding: 12px 18px; font-weight: 600">Survol, focus, changement de couleur</td><td style="padding: 12px 18px">150 à 250 ms</td><td style="padding: 12px 18px">ease</td><td style="padding: 12px 18px">Montrer ce qui est cliquable</td></tr>
+          <tr style="border-top: 1px solid #DCD8CC"><td style="padding: 12px 18px; font-weight: 600">Onglets, accordéons, messages</td><td style="padding: 12px 18px">250 à 350 ms</td><td style="padding: 12px 18px">cubic-bezier(.2, .7, .2, 1)</td><td style="padding: 12px 18px">Montrer un changement d'état</td></tr>
+          <tr style="border-top: 1px solid #DCD8CC"><td style="padding: 12px 18px; font-weight: 600">Apparition des sections et des cartes</td><td style="padding: 12px 18px">600 à 700 ms, décalage de 70 ms</td><td style="padding: 12px 18px">cubic-bezier(.2, .7, .2, 1)</td><td style="padding: 12px 18px">Guider l'ordre de lecture</td></tr>
+          <tr style="border-top: 1px solid #DCD8CC"><td style="padding: 12px 18px; font-weight: 600">Compteurs de chiffres clés</td><td style="padding: 12px 18px">1,6 s, une seule fois</td><td style="padding: 12px 18px">cubic-bezier(.2, .7, .2, 1)</td><td style="padding: 12px 18px">Mettre en valeur les chiffres</td></tr>
+          <tr style="border-top: 1px solid #DCD8CC; background: #F2F4F1"><td style="padding: 12px 18px; font-weight: 600">Préférence « réduire les animations »</td><td style="padding: 12px 18px">0 ms</td><td style="padding: 12px 18px">aucune</td><td style="padding: 12px 18px">Tout s'affiche directement, sans mouvement (WCAG 2.3.3)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size: 14px; color: #5C625C">À ne pas faire : carrousels automatiques, parallaxe, animations en boucle autour du contenu, effets de plus de 700 ms. Les apparitions au défilement se déclenchent une seule fois, quand le bloc entre à l'écran.</p>
+  </section>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2200}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const st = this.state || {};
+    const r = st.r || 0;
+    const send = st.send || 'idle';
+    const tab = st.tab || 0;
+    const acc = !!st.acc;
+    const TABS = ['Appels d’offres', 'Documents officiels', 'Rapports'];
+    const W = [150, 178, 104];
+    const left = W.slice(0, tab).reduce((a, b) => a + b, 0);
+    return {
+      even: r % 2 === 0, odd: r % 2 === 1,
+      replay: () => this.setState({ r: r + 1 }),
+      isIdle: send === 'idle', isLoad: send === 'load', isOk: send === 'ok', busy: send === 'load' ? 'true' : 'false',
+      sendStyle: 'min-width: 170px; ' + (send === 'ok' ? 'background: #2E7D4F' : ''),
+      send: () => {
+        if (send !== 'idle') { this.setState({ send: 'idle' }); return; }
+        this.setState({ send: 'load' });
+        setTimeout(() => this.setState({ send: 'ok' }), 1400);
+      },
+      tabs: TABS.map((label, i) => ({
+        label, on: i === tab ? 'true' : 'false',
+        pick: () => this.setState({ tab: i }),
+        style: 'width: ' + W[i] + 'px; min-height: 48px; border: 0; background: transparent; font: inherit; font-size: 15px; cursor: pointer; ' + (i === tab ? 'font-weight: 700; color: #24452F' : 'color: #4A504A'),
+      })),
+      indStyle: 'position: absolute; bottom: -1px; height: 3px; border-radius: 0; background: #24452F; left: ' + left + 'px; width: ' + W[tab] + 'px',
+      accOn: acc ? 'true' : 'false',
+      toggleAcc: () => this.setState({ acc: !acc }),
+      accStyle: 'display: grid; grid-template-rows: ' + (acc ? '1fr' : '0fr'),
+      chevStyle: 'display: inline-flex; transform: rotate(' + (acc ? 180 : 0) + 'deg)',
+      toast: !!st.toast,
+      showToast: () => { this.setState({ toast: true }); clearTimeout(this._t); this._t = setTimeout(() => this.setState({ toast: false }), 4000); },
+    };
+  }
+}
+</script>
+</body>
+</html>

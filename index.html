@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maquette du site PICD</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,system-ui,sans-serif;color:#303630;background:#FAF8F3;line-height:1.55}
+  header{background:#24452F;color:#fff;padding:56px 24px 64px}
+  .wrap{max-width:1080px;margin:0 auto}
+  .eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#D5A64B;font-weight:600;margin:0 0 12px}
+  h1{font-family:Manrope,sans-serif;font-size:clamp(32px,5vw,52px);line-height:1.1;margin:0 0 16px}
+  header p{max-width:640px;font-size:18px;margin:0 0 28px;color:#E6ECE4}
+  .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;background:#D5A64B;color:#1E2A20;font-weight:700;text-decoration:none}
+  .btn:hover{background:#E2B862}
+  main{padding:48px 24px 72px}
+  h2{font-family:Manrope,sans-serif;color:#24452F;font-size:26px;margin:40px 0 6px}
+  h2+p{margin:0 0 18px;color:#4A504A}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+  .card{display:block;padding:18px 20px;background:#fff;border:1px solid #DCD8CC;text-decoration:none;color:#24452F;font-weight:600}
+  .card span{display:block;font-weight:400;font-size:14px;color:#4A504A;margin-top:4px}
+  .card:hover{border-color:#24452F}
+  footer{padding:24px;border-top:1px solid #DCD8CC;font-size:14px;color:#4A504A}
+  footer a{color:#24452F}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="eyebrow">Plateforme Ivoirienne pour le Cacao Durable</p>
+    <h1>Maquette du futur site de la PICD</h1>
+    <p>Maquette navigable : cliquez dans les menus et les boutons pour passer d'une page à l'autre. Les pages s'adaptent à l'ordinateur, à la tablette et au téléphone.</p>
+    <a class="btn" href="Main.dc.html">Ouvrir le site (page d'accueil) &rarr;</a>
+  </div>
+</header>
+<main class="wrap">
+  <h2>Les pages du site</h2>
+  <p>Le parcours principal, dans l'ordre du menu.</p>
+  <div class="grid">
+    <a class="card" href="Main.dc.html">Accueil<span>Style retenu : carré, fond blanc</span></a>
+    <a class="card" href="LaPICD.dc.html">Qui sommes-nous ?<span>Histoire, gouvernance, membres</span></a>
+    <a class="card" href="NosActions.dc.html">Nos actions<span>Les quatre domaines d'action</span></a>
+    <a class="card" href="Coordinations.dc.html">Coordinations régionales<span>Carte et coordinations</span></a>
+    <a class="card" href="Ressources.dc.html">Publications<span>Appels d'offres, documents, rapports</span></a>
+    <a class="card" href="Actualites.dc.html">Actualités<span>Liste filtrable des articles</span></a>
+    <a class="card" href="Medias.dc.html">Médias<span>Galerie et visionneuse</span></a>
+    <a class="card" href="Contact.dc.html">Nous rejoindre · contact<span>Formulaire et coordonnées</span></a>
+  </div>
+
+  <h2>Gabarits</h2>
+  <p>Modèles de pages de contenu.</p>
+  <div class="grid">
+    <a class="card" href="Article.dc.html">Article · coûts de production</a>
+    <a class="card" href="ArticlePrix.dc.html">Article · prix bord champ 2025-2026</a>
+    <a class="card" href="ArticleAlerte.dc.html">Article · alerte campagne 2025-2026</a>
+    <a class="card" href="ArticleGiz.dc.html">Article · étude GIZ coopératives</a>
+    <a class="card" href="ArticleRecolte.dc.html">Article · récolte 2024-2025</a>
+    <a class="card" href="Document.dc.html">Fiche document</a>
+    <a class="card" href="Recherche.dc.html">Résultats de recherche</a>
+  </div>
+
+  <h2>Écrans mobiles et tablette</h2>
+  <p>Pour voir le site en version téléphone, ouvrez simplement les pages ci-dessus sur un téléphone.</p>
+  <div class="grid">
+    <a class="card" href="MobileMenu.dc.html">Téléphone · menu ouvert</a>
+    <a class="card" href="MobileContact.dc.html">Téléphone · contact avec erreurs</a>
+    <a class="card" href="Tablette.dc.html">Tablette 768 · accueil</a>
+  </div>
+
+  <h2>Charte graphique</h2>
+  <p>Couleurs, typographies, composants et animations.</p>
+  <div class="grid">
+    <a class="card" href="DesignSystem.dc.html">Design system</a>
+    <a class="card" href="Animations.dc.html">Animations et micro-interactions</a>
+    <a class="card" href="Header.dc.html">Composant · en-tête</a>
+    <a class="card" href="Footer.dc.html">Composant · pied de page</a>
+  </div>
+
+  <h2>Pistes graphiques explorées</h2>
+  <p>Autres propositions de page d'accueil, pour comparaison.</p>
+  <div class="grid">
+    <a class="card" href="AccueilB.dc.html">Piste B</a>
+    <a class="card" href="AccueilC.dc.html">Piste C « Carnet de terrain »</a>
+    <a class="card" href="AccueilD.dc.html">Piste D « Trame »</a>
+    <a class="card" href="AccueilE.dc.html">Piste E « Trame éditoriale »</a>
+  </div>
+</main>
+<footer>
+  <div class="wrap">Maquette de travail, contenus provisoires (les textes entre crochets sont à compléter). Version du 18 décembre 2026.</div>
+</footer>
+</body>
+</html>

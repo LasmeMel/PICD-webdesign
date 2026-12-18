@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PICD · Qui sommes-nous</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#303630;background:#FFFFFF;line-height:1.6}
+a{color:#24452F;text-decoration:none}a:hover{color:#496B4C}
+h1,h2,h3,h4{font-family:Manrope,system-ui,sans-serif;color:#24452F;margin:0;line-height:1.15;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+.w{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.ey{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#855630}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 22px;min-height:46px;border-radius:0;font-weight:600;font-size:15px;box-sizing:border-box;white-space:nowrap;border:0;cursor:pointer;font-family:inherit}
+.bo{background:#D5A64B;color:#24452F}.bo:hover{background:#E2BD6E;color:#24452F}
+.bv{background:#24452F;color:#fff}.bv:hover{background:#496B4C;color:#fff}
+.bi{border:1.5px solid rgba(255,255,255,.6);color:#fff;background:transparent}.bi:hover{background:rgba(255,255,255,.12);color:#fff}
+.bc{border:1.5px solid #24452F;color:#24452F;background:transparent}.bc:hover{background:#F2F4F1;color:#24452F}
+.lk{font-weight:600;display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.card{background:#fff;border:1px solid #DCD8CC;border-radius:0;box-sizing:border-box}
+.slot{background:#E6EAE4;color:#5C625C;font-size:13px;display:grid;place-items:center;text-align:center}
+/*anim*/
+@property --n{syntax:'<integer>';initial-value:0;inherits:false}
+.cnt{--n:var(--to);counter-reset:n var(--n);font-variant-numeric:tabular-nums}
+.cnt::after{content:counter(n)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@keyframes rv{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fd{from{opacity:0}to{opacity:1}}
+@keyframes zi{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+@keyframes cnt{from{--n:0}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08)}100%{transform:none;opacity:1}}
+@media (prefers-reduced-motion: no-preference){
+.b{transition:background-color .2s ease,color .2s ease,transform .15s ease,box-shadow .2s ease}
+.b:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 #D5A64B}.bo:hover{box-shadow:4px 4px 0 #24452F}
+.b:active{transform:none;box-shadow:none}
+.b svg,.lk svg{transition:transform .2s ease}
+.b:hover svg,.lk:hover svg,a:hover>.lk svg{transform:translateX(3px)}
+a.card,a[class~="card"]{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,border-color .2s ease}
+a.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(36,69,47,.12);border-color:#C9C4B5}
+a[style*="overflow: hidden"]>img,a.card>img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+a[style*="overflow: hidden"]:hover>img,a.card:hover>img{transform:scale(1.04)}
+[role="tab"],[aria-pressed]{transition:background-color .2s ease,color .2s ease,border-color .25s ease,box-shadow .2s ease}
+input,select,textarea{transition:border-color .2s ease,box-shadow .2s ease}
+h1{animation:rv .7s cubic-bezier(.2,.7,.2,1) both}
+h1+p{animation:rv .7s .12s cubic-bezier(.2,.7,.2,1) both}
+h1+p+div,h1+p+a{animation:rv .7s .24s cubic-bezier(.2,.7,.2,1) both}
+h1+p+div+div,h1+p+a+a{animation:rv .7s .36s cubic-bezier(.2,.7,.2,1) both}
+h1~nav,nav+h1~nav{animation:fd .5s both}
+.hero-img{animation:zi .9s .15s cubic-bezier(.2,.7,.2,1) both}
+.cnt{animation:cnt 1.6s .4s cubic-bezier(.2,.7,.2,1) both}
+.card{animation:rv .6s cubic-bezier(.2,.7,.2,1) both}
+:is(div,section)>.card:nth-child(2){animation-delay:.07s}
+:is(div,section)>.card:nth-child(3){animation-delay:.14s}
+:is(div,section)>.card:nth-child(4){animation-delay:.21s}
+:is(div,section)>.card:nth-child(5){animation-delay:.28s}
+:is(div,section)>.card:nth-child(n+6){animation-delay:.35s}
+[role="dialog"]{animation:fd .25s ease both}
+[role="dialog"] figure{animation:zi .35s cubic-bezier(.2,.7,.2,1) both}
+[role="tabpanel"]{animation:fd .35s ease both}
+[role="alert"]{animation:rv .4s cubic-bezier(.2,.7,.2,1) both}
+}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
+/*/anim*/
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid #D5A64B;outline-offset:2px}
+/*illus*/
+.hero-ill{position:absolute;top:50%;right:max(32px,calc((100% - 1200px) / 2 + 32px));transform:translateY(-50%);pointer-events:none;opacity:.95}
+.hero-ill svg{display:block}
+@keyframes ilf{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes ils{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes ilw{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes ilp{0%,100%{opacity:.5;transform:scale(.85)}50%{opacity:1;transform:scale(1.1)}}
+@keyframes ilr{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(1.8)}}
+@keyframes ild{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+@keyframes ilx{to{stroke-dashoffset:-48}}
+@keyframes ilfly{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(-10px,8px) rotate(-4deg)}}
+@media (prefers-reduced-motion: no-preference){
+.il-float{animation:ilf 6s ease-in-out infinite}
+.il-sway{transform-origin:110px 120px;animation:ils 5s ease-in-out infinite}
+.il-wave{animation:ilw 2.4s ease-in-out infinite}
+.il-pulse{transform-box:fill-box;transform-origin:center;animation:ilp 2.6s ease-in-out infinite}
+.il-ring{transform-box:fill-box;transform-origin:center;animation:ilr 2.6s ease-out infinite}
+.il-drop{animation:ild 3.2s ease-in-out infinite}
+.il-draw{animation:ilx 3s linear infinite}
+.il-fly{animation:ilfly 5s ease-in-out infinite}
+.il-d2{animation-delay:-1.2s}.il-d3{animation-delay:-2.4s}
+}
+@media (max-width: 900px){.hero-ill{display:none}}
+/*/illus*/
+/*resp*/
+img{max-width:100%}
+.burger{display:none}
+@media (max-width: 960px){
+.w{padding-left:20px!important;padding-right:20px!important}
+h1{font-size:clamp(32px,8.5vw,56px)!important;line-height:1.08!important}
+h2[style*="font-size: 3"],h2[style*="font-size: 4"],h2[style*="font-size: 5"],h2[style*="font-size: 6"]{font-size:clamp(26px,6.8vw,40px)!important}
+h3[style*="font-size: 3"],h3[style*="font-size: 4"]{font-size:24px!important}
+p[style*="font-size: 4"]{font-size:26px!important}
+section[style*="padding: 1"],section[style*="padding: 9"],section[style*="padding: 8"],section[style*="padding: 7"],section[style*="padding: 6"]{padding-top:56px!important;padding-bottom:56px!important}
+[style*="grid-template-columns"]:not([style*="auto-fit"]):not([style*="auto-fill"]):not(.keep){grid-template-columns:1fr!important}
+[style*="grid-row: span"],[style*="grid-column: span"]{grid-row:auto!important;grid-column:auto!important}
+[style*="grid-template-rows"]{grid-template-rows:none!important}
+[style*="gap: 80px"],[style*="gap: 64px"],[style*="gap: 56px"],[style*="gap: 48px"]{gap:28px!important}
+[style*="justify-content: space-between"]{flex-wrap:wrap}
+nav[aria-label="Navigation principale"]{display:none!important}
+.burger{display:grid!important;place-items:center;width:44px;height:44px;border:1px solid #DCD8CC;background:#FFFFFF;color:#24452F}
+.hide-m{display:none!important}
+}
+@media (max-width: 600px){
+div[style*="display: flex"]:not([role="tablist"]),span[style*="display: flex"]{flex-wrap:wrap}
+[style*="min-width: 3"],[style*="min-width: 4"]{min-width:0!important}
+}
+/*/resp*/
+</style>
+</helmet>
+
+<div style="width: 100%; background: #FFFFFF">
+<dc-import name="Header" active="Qui sommes-nous ?" hint-size="100%,124px"></dc-import>
+<section style="position: relative; overflow: hidden; border-radius: 0; background: linear-gradient(120deg, #1A3323 0%, #24452F 55%, #24452F 100%); color: #FFFFFF; padding: 56px 0 64px">
+<div aria-hidden="true" class="hero-ill"><svg width="340" height="230" viewBox="0 0 340 230" fill="none" stroke-linecap="round" stroke-linejoin="round"><g class="il-float"><circle cx="90" cy="70" r="16" stroke="#E2BD6E" stroke-width="2"></circle><path d="M62 128c4-22 16-34 28-34s24 12 28 34" stroke="#E2BD6E" stroke-width="2"></path></g>
+<g class="il-float il-d2"><circle cx="230" cy="62" r="16" stroke="#8FB08F" stroke-width="2"></circle><path d="M202 120c4-22 16-34 28-34s24 12 28 34" stroke="#8FB08F" stroke-width="2"></path></g>
+<g class="il-float il-d3"><circle cx="160" cy="130" r="16" stroke="rgba(255,255,255,.55)" stroke-width="2"></circle><path d="M132 188c4-22 16-34 28-34s24 12 28 34" stroke="rgba(255,255,255,.55)" stroke-width="2"></path></g>
+<path class="il-draw" d="M106 80 L144 124 M214 74 L176 124 M110 66 L210 60" stroke="#E2BD6E" stroke-width="1.5" stroke-dasharray="4 6"></path>
+<circle class="il-pulse" cx="160" cy="98" r="5" fill="#E2BD6E"></circle></svg></div>
+  <div class="w" style="display: flex; flex-direction: column; gap: 14px">
+    <nav aria-label="Fil d'Ariane" style="font-size: 14px; color: #C9C4B5; display: flex; gap: 8px; align-items: center"><a href="Main.dc.html" style="color: #C9C4B5">Accueil</a><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m9 6 6 6-6 6"></path></svg><span>La PICD</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m9 6 6 6-6 6"></path></svg><b style="color: #E2BD6E">Qui sommes-nous ?</b></nav>
+    <h1 style="color: #FFFFFF; font-size: 48px">Qui sommes-nous ?</h1>
+    <p style="font-size: 18px; color: #EEEBE2; max-width: 720px">Un cadre de concertation et d'action qui rassemble la société civile et les organisations de producteurs depuis 2020.</p>
+  </div>
+</section>
+
+<section style="padding: 88px 0">
+  <div class="w" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+    <div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+      <span class="ey">Notre histoire</span>
+      <h2 style="font-size: 36px">Relier le terrain aux lieux de décision</h2>
+      <p>Créée en 2020, la Plateforme Ivoirienne pour le Cacao Durable (PICD) est un cadre de concertation et d'action. Elle rassemble des organisations de la société civile (OSC) et des organisations professionnelles agricoles (OPA), sous la coordination d'INADES-Formation Côte d'Ivoire.</p>
+      <p>La PICD s'organise autour de groupes thématiques de réflexion et de coordinations régionales. Ces coordinations sont ses relais sur le terrain : elles font remonter les préoccupations des producteurs et veillent à ce que leurs réalités soient prises en compte dans les décisions.</p>
+    </div>
+    <img src="assets/161b931fdd6bbb8ce8e39a1ada1c1098.jpg" alt="Atelier de lancement du projet, 21 septembre 2023, Abidjan" style="flex: 1 1 460px; aspect-ratio: 7 / 5; border-radius: 0; object-fit: cover; display: block; min-width: 0">
+  </div>
+</section>
+
+
+<section style="padding: 0 0 88px">
+  <div class="w" style="display: flex; flex-direction: column; gap: 32px">
+    <div style="display: flex; flex-direction: column; gap: 10px"><span class="ey">Historique</span><h2 style="font-size: 36px">Les grandes étapes de la PICD</h2></div>
+    <ol style="list-style: none; margin: 0; padding: 0 0 0 8px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 32px 48px; border-left: 2px solid #DCD8CC">
+      <li style="position: relative; padding: 0 0 0 36px; display: flex; flex-direction: column; gap: 4px"><span style="position: absolute; left: 0; top: 4px; width: 16px; height: 16px; border-radius: 0; background: #D5A64B; box-shadow: 0 0 0 4px #FFFFFF"></span><span style="font-family: Manrope,system-ui,sans-serif; font-weight: 800; font-size: 18px; color: #855630">2020</span><h3 style="font-size: 20px">Création de la PICD</h3><p style="font-size: 15px; color: #4A504A">Des organisations de la société civile et des organisations de producteurs s’unissent dans un cadre de concertation, coordonné par INADES-Formation Côte d’Ivoire.</p></li>
+      <li style="position: relative; padding: 0 0 0 36px; display: flex; flex-direction: column; gap: 4px"><span style="position: absolute; left: 0; top: 4px; width: 16px; height: 16px; border-radius: 0; background: #24452F; box-shadow: 0 0 0 4px #FFFFFF"></span><span style="font-family: Manrope,system-ui,sans-serif; font-weight: 800; font-size: 18px; color: #855630">Sept. 2023</span><h3 style="font-size: 20px">Lancement du projet de renforcement de la société civile</h3><p style="font-size: 15px; color: #4A504A">Atelier de lancement à Abidjan, avec le soutien financier de l’Union européenne.</p></li>
+      <li style="position: relative; padding: 0 0 0 36px; display: flex; flex-direction: column; gap: 4px"><span style="position: absolute; left: 0; top: 4px; width: 16px; height: 16px; border-radius: 0; background: #24452F; box-shadow: 0 0 0 4px #FFFFFF"></span><span style="font-family: Manrope,system-ui,sans-serif; font-weight: 800; font-size: 18px; color: #855630">Nov. 2025</span><h3 style="font-size: 20px">Étude sur le mouvement coopératif</h3><p style="font-size: 15px; color: #4A504A">Publication d’une étude comparative Côte d’Ivoire et Ghana (GIZ).</p></li>
+      <li style="position: relative; padding: 0 0 0 36px; display: flex; flex-direction: column; gap: 4px"><span style="position: absolute; left: 0; top: 4px; width: 16px; height: 16px; border-radius: 0; background: #24452F; box-shadow: 0 0 0 4px #FFFFFF"></span><span style="font-family: Manrope,system-ui,sans-serif; font-weight: 800; font-size: 18px; color: #855630">Déc. 2025</span><h3 style="font-size: 20px">Alerte sur la campagne 2025-2026</h3><p style="font-size: 15px; color: #4A504A">La PICD signale publiquement des dysfonctionnements de la campagne.</p></li>
+      <li style="position: relative; padding: 0 0 0 36px; display: flex; flex-direction: column; gap: 4px"><span style="position: absolute; left: 0; top: 4px; width: 16px; height: 16px; border-radius: 0; background: #24452F; box-shadow: 0 0 0 4px #FFFFFF"></span><span style="font-family: Manrope,system-ui,sans-serif; font-weight: 800; font-size: 18px; color: #855630">Juil. 2026</span><h3 style="font-size: 20px">Rapport sur les coûts de production</h3><p style="font-size: 15px; color: #4A504A">Publication du rapport d’étude sur les coûts de production du cacao.</p></li>
+      <li style="position: relative; padding: 0 0 0 36px; display: flex; flex-direction: column; gap: 4px"><span style="position: absolute; left: 0; top: 4px; width: 16px; height: 16px; border-radius: 0; background: #24452F; box-shadow: 0 0 0 4px #FFFFFF"></span><span style="font-family: Manrope,system-ui,sans-serif; font-weight: 800; font-size: 18px; color: #855630">[Année]</span><h3 style="font-size: 20px">[Étape à compléter]</h3><p style="font-size: 15px; color: #4A504A">[Autres temps forts à fournir par la PICD.]</p></li>
+    </ol>
+  </div>
+</section>
+<section style="padding: 88px 0; background: #F2F4F1">
+  <div class="w" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px">
+    <div style="padding: 40px; border-radius: 0; background: #24452F; display: flex; flex-direction: column; gap: 12px"><h2 style="font-size: 28px; color: #E2BD6E">Notre mission</h2><p style="font-size: 18px; color: #FFFFFF">Porter collectivement la voix des productrices et producteurs de cacao et promouvoir une gouvernance plus inclusive, transparente et équitable de la filière cacao en Côte d'Ivoire.</p></div>
+    <div style="padding: 40px; border-radius: 0; background: #24452F; display: flex; flex-direction: column; gap: 12px"><h2 style="font-size: 28px; color: #E2BD6E">Notre vision</h2><p style="font-size: 18px; color: #FFFFFF">Une filière cacao ivoirienne où chaque productrice et chaque producteur vit dignement de son travail, participe aux décisions qui le concernent et contribue à la préservation des forêts. <span style="color: #C9C4B5">[à valider]</span></p></div>
+  </div>
+</section>
+
+
+<section style="padding: 88px 0 0">
+  <div class="w" style="display: flex; flex-direction: column; gap: 32px">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px"><div style="display: flex; flex-direction: column; gap: 10px"><span class="ey">Objectifs stratégiques</span><h2 style="font-size: 36px">Quatre objectifs, quatre domaines d'action</h2></div><span style="padding: 6px 12px; border-radius: 0; background: #F2F4F1; color: #855630; font-size: 13px; font-weight: 600">Formulation à valider avec le plan stratégique</span></div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px"><a href="NosActions.dc.html" class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 8px; color: #303630"><span style="font-family: Manrope,system-ui,sans-serif; font-weight: 800; font-size: 15px; color: #855630">Objectif 1</span><h3 style="font-size: 20px">Plaidoyer</h3><p style="font-size: 15px; color: #4A504A">Faire reconnaître les droits des producteurs dans les politiques de la filière.</p><span class="lk" style="color: #24452F; margin-top: auto">Voir le domaine <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a><a href="NosActions.dc.html" class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 8px; color: #303630"><span style="font-family: Manrope,system-ui,sans-serif; font-weight: 800; font-size: 15px; color: #855630">Objectif 2</span><h3 style="font-size: 20px">Sensibilisation</h3><p style="font-size: 15px; color: #4A504A">Rendre l’information sur la filière accessible aux producteurs et aux communautés.</p><span class="lk" style="color: #24452F; margin-top: auto">Voir le domaine <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a><a href="NosActions.dc.html" class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 8px; color: #303630"><span style="font-family: Manrope,system-ui,sans-serif; font-weight: 800; font-size: 15px; color: #855630">Objectif 3</span><h3 style="font-size: 20px">Analyse et communication</h3><p style="font-size: 15px; color: #4A504A">Produire et diffuser des analyses indépendantes sur la filière.</p><span class="lk" style="color: #24452F; margin-top: auto">Voir le domaine <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a><a href="NosActions.dc.html" class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 8px; color: #303630"><span style="font-family: Manrope,system-ui,sans-serif; font-weight: 800; font-size: 15px; color: #855630">Objectif 4</span><h3 style="font-size: 20px">Remédiation</h3><p style="font-size: 15px; color: #4A504A">Faire remonter les difficultés du terrain et contribuer à leur résolution.</p><span class="lk" style="color: #24452F; margin-top: auto">Voir le domaine <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a></div>
+  </div>
+</section>
+<section style="padding: 88px 0">
+  <div class="w" style="display: flex; flex-direction: column; gap: 32px">
+    <div style="display: flex; flex-direction: column; gap: 10px"><span class="ey">Nos valeurs</span><h2 style="font-size: 36px">Six valeurs qui guident notre action</h2><p style="font-size: 14px; color: #855630; font-weight: 600">[Liste et formulation à valider par la PICD]</p></div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+      <div class="card" style="padding: 24px; display: flex; gap: 16px"><span style="flex: none; font-family: Manrope,system-ui,sans-serif; font-weight: 700; font-size: 28px; color: #A66E3E; line-height: 1">01</span><div><h3 style="font-size: 20px; margin-bottom: 4px">Inclusion</h3><p style="font-size: 14px; color: #5C625C">Les productrices, les producteurs, les femmes et les jeunes ont leur place dans chaque décision qui touche la filière.</p></div></div>
+      <div class="card" style="padding: 24px; display: flex; gap: 16px"><span style="flex: none; font-family: Manrope,system-ui,sans-serif; font-weight: 700; font-size: 28px; color: #A66E3E; line-height: 1">02</span><div><h3 style="font-size: 20px; margin-bottom: 4px">Transparence</h3><p style="font-size: 14px; color: #5C625C">Nous partageons une information fiable, accessible et à jour, et nous la réclamons de tous les acteurs.</p></div></div>
+      <div class="card" style="padding: 24px; display: flex; gap: 16px"><span style="flex: none; font-family: Manrope,system-ui,sans-serif; font-weight: 700; font-size: 28px; color: #A66E3E; line-height: 1">03</span><div><h3 style="font-size: 20px; margin-bottom: 4px">Équité</h3><p style="font-size: 14px; color: #5C625C">Nous défendons une juste rémunération et le respect des droits de celles et ceux qui cultivent le cacao.</p></div></div>
+      <div class="card" style="padding: 24px; display: flex; gap: 16px"><span style="flex: none; font-family: Manrope,system-ui,sans-serif; font-weight: 700; font-size: 28px; color: #A66E3E; line-height: 1">04</span><div><h3 style="font-size: 20px; margin-bottom: 4px">Durabilité</h3><p style="font-size: 14px; color: #5C625C">Nous soutenons une cacaoculture qui protège les forêts, les sols et l'avenir des communautés.</p></div></div>
+      <div class="card" style="padding: 24px; display: flex; gap: 16px"><span style="flex: none; font-family: Manrope,system-ui,sans-serif; font-weight: 700; font-size: 28px; color: #A66E3E; line-height: 1">05</span><div><h3 style="font-size: 20px; margin-bottom: 4px">Dialogue</h3><p style="font-size: 14px; color: #5C625C">Nous croyons à la concertation et aux propositions constructives plutôt qu'à l'opposition.</p></div></div>
+      <div class="card" style="padding: 24px; display: flex; gap: 16px"><span style="flex: none; font-family: Manrope,system-ui,sans-serif; font-weight: 700; font-size: 28px; color: #A66E3E; line-height: 1">06</span><div><h3 style="font-size: 20px; margin-bottom: 4px">Ancrage local</h3><p style="font-size: 14px; color: #5C625C">Nos coordinations régionales relient la réalité du terrain aux décisions nationales et internationales.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding: 88px 0; background: #F2F4F1">
+  <div class="w" style="display: flex; flex-direction: column; gap: 32px">
+    <div style="display: flex; flex-direction: column; gap: 10px"><span class="ey">Gouvernance</span><h2 style="font-size: 36px">Une organisation au service de ses membres</h2><p style="font-size: 18px; color: #5C625C; max-width: 720px">Organes de décision, secrétariat exécutif assuré par INADES-Formation Côte d'Ivoire et coordinations régionales.</p></div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px">
+      <div style="display: flex; flex-direction: column; gap: 10px"><div data-picture-slot="" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 0; background: #855630; color: #F2F4F1; font-size: 13px; display: grid; place-items: center">Portrait</div><h3 style="font-size: 18px">[Nom Prénom]</h3><p style="font-size: 14px; color: #5C625C">Président·e du comité de pilotage</p></div>
+      <div style="display: flex; flex-direction: column; gap: 10px"><div data-picture-slot="" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 0; background: #855630; color: #F2F4F1; font-size: 13px; display: grid; place-items: center">Portrait</div><h3 style="font-size: 18px">[Nom Prénom]</h3><p style="font-size: 14px; color: #5C625C">Secrétaire exécutif·ve</p></div>
+      <div style="display: flex; flex-direction: column; gap: 10px"><div data-picture-slot="" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 0; background: #855630; color: #F2F4F1; font-size: 13px; display: grid; place-items: center">Portrait</div><h3 style="font-size: 18px">[Nom Prénom]</h3><p style="font-size: 14px; color: #5C625C">Chargé·e de plaidoyer</p></div>
+      <div style="display: flex; flex-direction: column; gap: 10px"><div data-picture-slot="" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 0; background: #855630; color: #F2F4F1; font-size: 13px; display: grid; place-items: center">Portrait</div><h3 style="font-size: 18px">[Nom Prénom]</h3><p style="font-size: 14px; color: #5C625C">Chargé·e de communication</p></div>
+    </div>
+  </div>
+</section>
+
+
+<section style="padding: 88px 0 0">
+  <div class="w" style="display: flex; flex-direction: column; gap: 28px">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px"><div style="display: flex; flex-direction: column; gap: 10px"><span class="ey">Documents institutionnels</span><h2 style="font-size: 36px">Nos textes de référence</h2></div><a class="lk" href="Ressources.dc.html">Tous les documents officiels <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px"><div class="card" style="padding: 18px 20px; display: flex; gap: 16px; align-items: center"><span style="flex: none; width: 44px; height: 54px; border-radius: 0; background: #FBE4E2; color: #B3261E; display: grid; place-items: center; font-size: 11px; font-weight: 700">PDF</span><div style="flex: 1; min-width: 0"><h3 style="font-size: 17px">Statuts et règlement intérieur</h3><span style="font-size: 13px; color: #5C625C">[date] · PDF · à fournir</span></div><a href="Ressources.dc.html" aria-label="Télécharger : Statuts et règlement intérieur" style="flex: none; width: 44px; height: 44px; border-radius: 0; border: 1.5px solid #24452F; color: #24452F; display: grid; place-items: center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg></a></div><div class="card" style="padding: 18px 20px; display: flex; gap: 16px; align-items: center"><span style="flex: none; width: 44px; height: 54px; border-radius: 0; background: #FBE4E2; color: #B3261E; display: grid; place-items: center; font-size: 11px; font-weight: 700">PDF</span><div style="flex: 1; min-width: 0"><h3 style="font-size: 17px">Plan stratégique</h3><span style="font-size: 13px; color: #5C625C">[période] · PDF · à fournir</span></div><a href="Ressources.dc.html" aria-label="Télécharger : Plan stratégique" style="flex: none; width: 44px; height: 44px; border-radius: 0; border: 1.5px solid #24452F; color: #24452F; display: grid; place-items: center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg></a></div><div class="card" style="padding: 18px 20px; display: flex; gap: 16px; align-items: center"><span style="flex: none; width: 44px; height: 54px; border-radius: 0; background: #FBE4E2; color: #B3261E; display: grid; place-items: center; font-size: 11px; font-weight: 700">PDF</span><div style="flex: 1; min-width: 0"><h3 style="font-size: 17px">Dernier rapport annuel</h3><span style="font-size: 13px; color: #5C625C">[année] · PDF · à fournir</span></div><a href="Ressources.dc.html" aria-label="Télécharger : Dernier rapport annuel" style="flex: none; width: 44px; height: 44px; border-radius: 0; border: 1.5px solid #24452F; color: #24452F; display: grid; place-items: center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg></a></div></div>
+  </div>
+</section>
+<section style="padding: 88px 0">
+  <div class="w" style="display: flex; flex-direction: column; gap: 32px">
+    <div style="display: flex; flex-direction: column; gap: 10px"><span class="ey">Partenaires</span><h2 style="font-size: 36px">Ils soutiennent notre action</h2></div>
+    <div style="display: flex; flex-wrap: wrap; gap: 16px">
+      <img src="assets/984a5a8cf059f60f3342ec132c061048.png" alt="Cofinancé par l’Union européenne" style="width: 180px; height: 72px; border-radius: 0; box-sizing: border-box; padding: 8px; background: #FFFFFF; border: 1px solid #DCD8CC; object-fit: contain; display: block">
+      <img src="assets/ab049875491188ec51bbccd4b18ca103.png" alt="INADES-Formation Côte d’Ivoire" style="width: 180px; height: 72px; border-radius: 0; box-sizing: border-box; padding: 8px; background: #FFFFFF; border: 1px solid #DCD8CC; object-fit: contain; display: block">
+      <img src="assets/708c29c419573c231f6c8fdb7b4a09ea.png" alt="Solidaridad" style="width: 180px; height: 72px; border-radius: 0; box-sizing: border-box; padding: 8px; background: #FFFFFF; border: 1px solid #DCD8CC; object-fit: contain; display: block">
+      <img src="assets/c4a93a3ef462e622783a2ffd72316e5b.png" alt="INKOTA" style="width: 180px; height: 72px; border-radius: 0; box-sizing: border-box; padding: 8px; background: #FFFFFF; border: 1px solid #DCD8CC; object-fit: contain; display: block">
+      <img src="assets/27bcfc370109fba11477a5376ec478e9.png" alt="Fern" style="width: 180px; height: 72px; border-radius: 0; box-sizing: border-box; padding: 8px; background: #FFFFFF; border: 1px solid #DCD8CC; object-fit: contain; display: block">
+      <img src="assets/d03d60948ac20c8d886dcf9ce9245f1e.png" alt="IDEF" style="width: 180px; height: 72px; border-radius: 0; box-sizing: border-box; padding: 8px; background: #FFFFFF; border: 1px solid #DCD8CC; object-fit: contain; display: block">
+    </div>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; padding: 40px 48px; border-radius: 0; background: #F2F4F1">
+      <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 8px"><h2 style="font-size: 32px">Travaillons ensemble pour un cacao plus durable</h2><p style="font-size: 18px; color: #4A504A">Organisation, partenaire technique ou financier : rejoignez notre action pour un cacao durable et équitable.</p></div>
+      <a class="b bv" href="Contact.dc.html">Collaborer avec nous <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+    </div>
+  </div>
+</section>
+<dc-import name="Footer" hint-size="100%,470px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3820}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
